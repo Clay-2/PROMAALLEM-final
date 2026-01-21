@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Tarifs | ProMaallem</title>
+
+    <!-- Design System Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Config -->
+    <script src="js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-background text-slate-800 font-sans antialiased selection:bg-primary selection:text-white">
+
+    <!-- Glassmorphism Navbar -->
+    <nav class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="index.html"
+                    class="flex-shrink-0 flex items-center gap-2 cursor-pointer hover:opacity-80 transition">
+                    <img src="logo-promaallem.png" alt="ProMaallem" class="h-10 w-auto">
+                    <span class="font-display font-bold text-xl text-secondary tracking-tight">ProMaallem</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html"
+                        class="text-sm font-medium text-slate-500 hover:text-primary transition">Accueil</a>
+                    <a href="services.html"
+                        class="text-sm font-medium text-slate-500 hover:text-primary transition">Services</a>
+                    <a href="artisans.html" class="text-sm font-medium text-slate-500 hover:text-primary transition">Nos
+                        Experts</a>
+                    <a href="about.html" class="text-sm font-medium text-slate-500 hover:text-primary transition">À
+                        propos</a>
+                </div>
+
+                <!-- Actions -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="login.html"
+                        class="text-sm font-bold text-secondary hover:text-primary transition">Connexion</a>
+                    <a href="signup.html"
+                        class="bg-primary text-white text-sm font-bold px-6 py-3 rounded-full shadow-lg shadow-blue-500/30 hover:shadow-blue-500/50 hover:-translate-y-0.5 transition-all duration-300">
+                        S'inscrire
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-secondary hover:bg-slate-50 p-2 rounded-full transition">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Spacer for fixed Nav -->
+    <div class="h-20"></div>
+
+    <!-- Header -->
+    <header class="relative pt-24 pb-24 px-6 text-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 hero-pattern opacity-[0.3]"></div>
+        </div>
+        <div class="relative z-10 max-w-3xl mx-auto">
+            <span
+                class="inline-block px-4 py-1.5 rounded-full bg-blue-50 text-primary text-xs font-bold tracking-wide mb-6 uppercase">Transparence
+                & Confiance</span>
+            <h1 data-i18n="prices-title"
+                class="text-4xl md:text-5xl font-display font-extrabold text-secondary mb-6 tracking-tight">Nos Tarifs
+                Clairs et Fixes</h1>
+            <p data-i18n="prices-subtitle" class="text-xl text-slate-500 max-w-2xl mx-auto font-medium">Aucune mauvaise
+                surprise. Nos prix sont fixes, connus à l'avance et incluent le déplacement.</p>
+        </div>
+    </header>
+
+    <!-- Pricing Grid -->
+    <section class="max-w-7xl mx-auto px-6 -mt-10 pb-24 relative z-20">
+        <div id="pricing-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Cards injected via JS -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-slate-300 py-16">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-1">
+                <a href="index.html" class="inline-flex items-center gap-2 mb-6 group">
+                    <img src="logo-promaallem.png" alt="ProMaallem"
+                        class="h-8 w-auto brightness-0 invert opacity-90 group-hover:opacity-100 transition">
+                    <span class="font-display font-bold text-xl text-white tracking-tight">ProMaallem</span>
+                </a>
+                <p class="text-sm leading-relaxed text-slate-400 mb-6">La plateforme de référence pour tous vos travaux
+                    à domicile au Maroc. Qualité, confiance et rapidité.</p>
+                <div class="flex items-center gap-4">
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="linkedin" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Liens Utiles</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="about.html" class="hover:text-primary transition-colors flex items-center gap-2">Qui
+                            sommes-nous</a></li>
+                    <li><a href="services.html"
+                            class="hover:text-primary transition-colors flex items-center gap-2">Services</a></li>
+                    <li><a href="artisans.html" class="hover:text-primary transition-colors flex items-center gap-2">Nos
+                            Experts</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Légal</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#" class="hover:text-primary transition-colors">Conditions Générales</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors">Politique de confidentialité</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Contact</h4>
+                <ul class="space-y-4 text-sm">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="mail" class="w-4 h-4 mt-1 text-primary"></i>
+                        <span class="text-slate-400">contact@promaallem.ma</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="phone" class="w-4 h-4 mt-1 text-primary"></i>
+                        <span class="text-slate-400">+212 5 22 00 00 00</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/tarifs_data.js"></script>
+    <script src="js/i18n.js"></script>
+    <!-- AI Assistant -->
+    <script src="js/chipp-chatbot.js"></script>
+
+    <script>
+        lucide.createIcons();
+
+        const grid = document.getElementById('pricing-grid');
+
+        function renderTarifs() {
+            grid.innerHTML = '';
+            const lang = window.currentLang ? window.currentLang() : 'fr';
+            const currency = lang === 'ar' ? 'د.م' : 'DH';
+
+            tarifsData.forEach((item, index) => {
+                const el = document.createElement('div');
+                // Highlight middle card for variety
+                const isHighlight = index === 1;
+
+                // Unified Premium Card Style
+                el.className = `bg-white p-8 rounded-[2rem] shadow-premium flex flex-col items-center text-center border transition-transform duration-300 hover:-translate-y-2 ${isHighlight ? 'border-primary/20 relative z-10' : 'border-slate-50'}`;
+
+                let itemsHtml = '';
+                item.items.forEach(subItem => {
+                    const itemName = subItem[lang] || subItem['fr'];
+                    itemsHtml += `<li class="flex items-start justify-between w-full border-b border-slate-50 pb-3 last:border-0 last:pb-0">
+                        <span class="flex items-start gap-2 text-left text-sm text-slate-600 font-medium"><i data-lucide="check" class="w-4 h-4 text-green-500 shrink-0 mt-0.5"></i> ${itemName}</span>
+                        <span class="font-bold text-secondary whitespace-nowrap text-sm bg-slate-50 px-2 py-0.5 rounded-md">${subItem.price} <span class="text-[10px] text-slate-400 font-normal">${currency}</span></span>
+                    </li>`;
+                });
+
+                el.innerHTML = `
+                    ${isHighlight ? `<div class="absolute -top-4 bg-primary text-white px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-wider shadow-lg shadow-blue-500/30" data-i18n="prices-card-popular">Le choix Pro</div>` : ''}
+                    
+                    <div class="w-16 h-16 ${isHighlight ? 'bg-blue-600 text-white shadow-lg shadow-blue-600/30' : 'bg-blue-50 text-primary'} rounded-2xl flex items-center justify-center mb-6 transition-all group-hover:scale-110">
+                        <i data-lucide="${item.icon}" class="w-8 h-8"></i>
+                    </div>
+                    
+                    <h3 class="text-xl font-display font-bold mb-2 text-secondary">${item.title[lang] || item.title['fr']}</h3>
+                    <div class="text-sm text-slate-400 mb-8 flex items-end gap-1 justify-center">
+                        <span data-i18n="prices-from" class="mb-1">À partir de</span>
+                        <span class="text-3xl font-extrabold text-secondary leading-none">${item.basePrice}</span>
+                        <span class="font-bold mb-1">${currency}</span>
+                    </div>
+
+                    <ul class="w-full mb-8 space-y-3">
+                        ${itemsHtml}
+                    </ul>
+
+                    <a href="booking.html" data-i18n="prices-btn-order"
+                        class="w-full mt-auto ${isHighlight ? 'btn-primary bg-primary text-white hover:bg-blue-700' : 'bg-slate-50 text-secondary hover:bg-slate-100'} font-bold py-4 rounded-full transition-all shadow-sm hover:shadow-lg flex items-center justify-center gap-2 group">
+                        Commander
+                        <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                `;
+                grid.appendChild(el);
+            });
+            lucide.createIcons();
+
+            // Re-apply translations for static UI elements newly injected
+            if (window.applyLanguage) window.applyLanguage(lang);
+        }
+
+        // Init
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.currentLang) {
+                renderTarifs();
+            } else {
+                setTimeout(renderTarifs, 100);
+            }
+        });
+
+        const observer = new MutationObserver(() => {
+            renderTarifs();
+        });
+        observer.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+
+    </script>
+</body>
+
+</html>

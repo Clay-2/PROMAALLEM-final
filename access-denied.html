@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr" class="h-full">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accès Refusé | ProMaallem</title>
+
+    <!-- Design System Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Config -->
+    <script src="js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body
+    class="font-sans text-slate-800 bg-background h-full flex items-center justify-center p-6 selection:bg-primary selection:text-white relative overflow-hidden">
+
+    <!-- Background Decor -->
+    <div class="absolute inset-0 hero-pattern opacity-[0.3] pointer-events-none"></div>
+
+    <div
+        class="max-w-md w-full bg-white rounded-[2rem] shadow-premium border border-slate-100 p-8 md:p-12 text-center relative overflow-hidden z-10 animate-fade-in-up">
+
+        <!-- Decoration -->
+        <div class="absolute top-0 left-0 w-full h-1.5 bg-urgence"></div>
+
+        <div class="inline-flex items-center justify-center w-20 h-20 mb-8 rounded-full bg-red-50 ring-4 ring-red-50">
+            <i data-lucide="lock" class="w-10 h-10 text-urgence"></i>
+        </div>
+
+        <h1 data-i18n="access-title" class="text-3xl font-display font-bold text-secondary mb-4 tracking-tight">Accès
+            Restreint</h1>
+        <p data-i18n="access-desc" class="text-slate-500 mb-8 leading-relaxed font-medium">
+            Vous n'êtes pas enregistré pour utiliser cette application. Veuillez contacter l'administrateur pour
+            demander l'accès.
+        </p>
+
+        <div class="p-6 bg-slate-50 rounded-2xl text-sm text-left text-slate-600 mb-8 border border-slate-100">
+            <p data-i18n="access-help-title" class="font-bold text-secondary mb-3 flex items-center gap-2">
+                <i data-lucide="help-circle" class="w-4 h-4 text-primary"></i>
+                Si vous pensez qu'il s'agit d'une erreur :
+            </p>
+            <ul class="space-y-2.5">
+                <li class="flex items-start gap-2.5">
+                    <div class="w-1.5 h-1.5 rounded-full bg-primary mt-1.5 shrink-0"></div>
+                    <span data-i18n="access-help-1">Vérifiez que vous êtes connecté avec le bon compte</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                    <div class="w-1.5 h-1.5 rounded-full bg-primary mt-1.5 shrink-0"></div>
+                    <span data-i18n="access-help-2">Contactez le support ProMaallem</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                    <div class="w-1.5 h-1.5 rounded-full bg-primary mt-1.5 shrink-0"></div>
+                    <span data-i18n="access-help-3">Essayez de vous déconnecter et reconnecter</span>
+                </li>
+            </ul>
+        </div>
+
+        <a href="index.html"
+            class="block w-full btn-primary bg-primary text-white py-4 rounded-full font-bold text-lg hover:bg-blue-600 transition-all shadow-lg shadow-blue-500/30 flex items-center justify-center gap-2 group">
+            <span data-i18n="payment-success-return">Retour à l'accueil</span>
+            <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+
+        <div class="mt-8 flex justify-center">
+            <button onclick="toggleLanguage()" id="lang-btn"
+                class="text-xs font-bold border border-slate-200 px-3 py-1.5 rounded-lg hover:bg-slate-50 transition-all text-slate-400">Français</button>
+        </div>
+
+    </div>
+
+    <script src="js/i18n.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

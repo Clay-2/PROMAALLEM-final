@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Services | ProMaallem</title>
+
+    <!-- Design System Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Config -->
+    <script src="js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-background text-slate-800 font-sans antialiased selection:bg-primary selection:text-white">
+
+    <!-- Glassmorphism Navbar (Identical to index.html) -->
+    <nav class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="index.html"
+                    class="flex-shrink-0 flex items-center gap-2 cursor-pointer hover:opacity-80 transition">
+                    <img src="logo-promaallem.png" alt="ProMaallem" class="h-10 w-auto">
+                    <span class="font-display font-bold text-xl text-secondary tracking-tight">ProMaallem</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html"
+                        class="text-sm font-medium text-slate-500 hover:text-primary transition">Accueil</a>
+                    <a href="services.html"
+                        class="text-sm font-semibold text-secondary hover:text-primary transition">Services</a>
+                    <a href="artisans.html" class="text-sm font-medium text-slate-500 hover:text-primary transition">Nos
+                        Experts</a>
+                    <a href="about.html" class="text-sm font-medium text-slate-500 hover:text-primary transition">À
+                        propos</a>
+                </div>
+
+                <!-- Actions -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="login.html"
+                        class="text-sm font-bold text-secondary hover:text-primary transition">Connexion</a>
+                    <a href="signup.html"
+                        class="bg-primary text-white text-sm font-bold px-6 py-3 rounded-full shadow-lg shadow-blue-500/30 hover:shadow-blue-500/50 hover:-translate-y-0.5 transition-all duration-300">
+                        S'inscrire
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-secondary hover:bg-slate-50 p-2 rounded-full transition">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                    <!-- Note: Mobile menu JS logic to be unified later, placeholder -->
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Spacer for fixed Nav -->
+    <div class="h-20"></div>
+
+    <!-- Page Header (Unified Design) -->
+    <header class="relative overflow-hidden pt-12 pb-20 text-center">
+        <!-- Background Decor -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 hero-pattern opacity-[0.4]"></div>
+            <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-blue-50/50 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-6">
+            <h1 data-i18n="services-title"
+                class="font-display font-extrabold text-4xl md:text-5xl text-secondary mb-6 tracking-tight">Nos Services
+            </h1>
+            <p data-i18n="services-subtitle" class="text-lg text-slate-500 max-w-2xl mx-auto mb-10 leading-relaxed">Une
+                expertise professionnelle pour chaque besoin de votre maison.</p>
+
+            <!-- Search Input (Premium Style) -->
+            <div class="max-w-xl mx-auto relative group">
+                <div
+                    class="absolute -inset-1 bg-gradient-to-r from-primary to-blue-300 rounded-full blur opacity-25 group-hover:opacity-40 transition duration-1000">
+                </div>
+                <div class="relative bg-white rounded-full shadow-premium flex items-center p-1">
+                    <div class="pl-5 text-slate-400">
+                        <i data-lucide="search" class="w-5 h-5"></i>
+                    </div>
+                    <input type="text" id="search-input" data-i18n="services-search-placeholder"
+                        placeholder="Rechercher un service (ex: Plomberie)..."
+                        class="w-full h-12 px-4 bg-transparent border-none focus:ring-0 text-slate-700 placeholder-slate-400 font-medium text-base">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Service Grid -->
+    <section class="max-w-7xl mx-auto px-6 pb-24">
+        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Cards will be injected here by JS -->
+        </div>
+
+        <div id="no-results" class="hidden text-center py-20">
+            <div class="w-20 h-20 bg-slate-50 rounded-full flex items-center justify-center mx-auto mb-6">
+                <i data-lucide="search-x" class="w-10 h-10 text-slate-300"></i>
+            </div>
+            <h3 data-i18n="services-no-results" class="text-xl font-bold text-secondary mb-2">Aucun service trouvé</h3>
+            <p data-i18n="services-try-again" class="text-slate-400">Essayez une autre recherche ou vérifiez
+                l'orthographe.</p>
+        </div>
+    </section>
+
+    <!-- Footer (Identical to index.html) -->
+    <footer class="bg-secondary text-slate-300 py-16">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-1">
+                <a href="index.html" class="inline-flex items-center gap-2 mb-6 group">
+                    <img src="logo-promaallem.png" alt="ProMaallem"
+                        class="h-8 w-auto brightness-0 invert opacity-90 group-hover:opacity-100 transition">
+                    <span class="font-display font-bold text-xl text-white tracking-tight">ProMaallem</span>
+                </a>
+                <p class="text-sm leading-relaxed text-slate-400 mb-6">La plateforme de référence pour tous vos travaux
+                    à domicile au Maroc. Qualité, confiance et rapidité.</p>
+                <div class="flex items-center gap-4">
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="linkedin" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Liens Utiles</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="about.html" class="hover:text-primary transition-colors flex items-center gap-2">Qui
+                            sommes-nous</a></li>
+                    <li><a href="services.html"
+                            class="hover:text-primary transition-colors flex items-center gap-2">Services</a></li>
+                    <li><a href="artisans.html" class="hover:text-primary transition-colors flex items-center gap-2">Nos
+                            Experts</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Légal</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#" class="hover:text-primary transition-colors">Conditions Générales</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors">Politique de confidentialité</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Contact</h4>
+                <ul class="space-y-4 text-sm">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="mail" class="w-4 h-4 mt-1 text-primary"></i>
+                        <span class="text-slate-400">contact@promaallem.ma</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="phone" class="w-4 h-4 mt-1 text-primary"></i>
+                        <span class="text-slate-400">+212 5 22 00 00 00</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+            <p>&copy; 2026 ProMaallem. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts (Preserving Logic) -->
+    <script>
+        // 1. Data Structure with Translations (Preserved)
+        const services = [
+            {
+                id: 'plomberie',
+                title: 'Plomberie',
+                title_ar: 'سباكة',
+                title_en: 'Plumbing',
+                description: 'Fuites, robinetterie, chauffe-eau, débouchage.',
+                description_ar: 'تسربات، تركيب صنابير، سخانات مياه، تسليك مجاري.',
+                description_en: 'Leaks, faucets, water heaters, unclogging.',
+                price: '150 DH',
+                iconName: 'droplet',
+                isPopular: false
+            },
+            {
+                id: 'electricite',
+                title: 'Électricité',
+                title_ar: 'كهرباء',
+                title_en: 'Electricity',
+                description: 'Pannes, installation prises, tableaux électriques.',
+                description_ar: 'انقطاع الكهرباء، تركيب مقابس، لوحات كهربائية.',
+                description_en: 'Outages, socket installation, electrical panels.',
+                price: '120 DH',
+                iconName: 'zap',
+                isPopular: true
+            },
+            {
+                id: 'serrurerie',
+                title: 'Serrurerie',
+                title_ar: 'أقفال وأبواب',
+                title_en: 'Locksmith',
+                description: 'Ouverture de porte claquée, changement de serrure.',
+                description_ar: 'فتح الأبواب المغلقة، تغيير الأقفال، تأمين الأبواب.',
+                description_en: 'Door opening, lock changing, security.',
+                price: '200 DH',
+                iconName: 'key',
+                isPopular: false
+            },
+            {
+                id: 'climatisation',
+                title: 'Climatisation',
+                title_ar: 'تكييف',
+                title_en: 'Air Conditioning',
+                description: 'Entretien, nettoyage filtres, recharge gaz.',
+                description_ar: 'صيانة، تنظيف الفلاتر، شحن الغاز، تركيب.',
+                description_en: 'Maintenance, filter cleaning, gas refill.',
+                price: '250 DH',
+                iconName: 'thermometer-snowflake',
+                isPopular: false
+            },
+            {
+                id: 'peinture',
+                title: 'Peinture',
+                title_ar: 'صباغة',
+                title_en: 'Painting',
+                description: 'Retouches, peinture murs et plafonds, papier.',
+                description_ar: 'رتوش، صباغة الجدران والأسقف، ورق جدران.',
+                description_en: 'Touch-ups, wall and ceiling painting, wallpaper.',
+                price: '300 DH',
+                iconName: 'paint-bucket',
+                isPopular: false
+            },
+            {
+                id: 'bricolage',
+                title: 'Bricolage',
+                title_ar: 'إصلاحات عامة',
+                title_en: 'Handyman',
+                description: 'Montage de meubles, fixation tringles, petits travaux.',
+                description_ar: 'تركيب الأثاث، تعليق الستائر، إصلاحات صغيرة.',
+                description_en: 'Furniture assembly, curtain rods, small repairs.',
+                price: '100 DH',
+                iconName: 'hammer',
+                isPopular: false
+            },
+            {
+                id: 'menage',
+                title: 'Femme de Ménage',
+                title_ar: 'عاملة نظافة',
+                title_en: 'Housekeeping',
+                description: 'Ménage standard, grand ménage, repassage.',
+                description_ar: 'تنظيف يومي، تخمال شامل، تحديد الملابس.',
+                description_en: 'Cleaning, deep cleaning, ironing services.',
+                price: '200 DH',
+                iconName: 'sparkles',
+                isPopular: true
+            }
+        ];
+
+        // 2. Rendering Function
+        const grid = document.getElementById('services-grid');
+        const noResults = document.getElementById('no-results');
+
+        function renderServices(filterText = '') {
+            grid.innerHTML = '';
+            const lang = document.documentElement.lang || 'fr';
+
+            const filtered = services.filter(service => {
+                let t = service.title;
+                let d = service.description;
+                if (lang === 'ar') { t = service.title_ar; d = service.description_ar; }
+                if (lang === 'en') { t = service.title_en; d = service.description_en; }
+                return t.toLowerCase().includes(filterText.toLowerCase()) || d.toLowerCase().includes(filterText.toLowerCase())
+            });
+
+            if (filtered.length === 0) {
+                noResults.classList.remove('hidden');
+            } else {
+                noResults.classList.add('hidden');
+
+                filtered.forEach(service => {
+                    let title = service.title;
+                    let desc = service.description;
+                    let popularText = 'POPULAIRE';
+
+                    if (lang === 'ar') {
+                        title = service.title_ar;
+                        desc = service.description_ar;
+                        popularText = 'شائع';
+                    } else if (lang === 'en') {
+                        title = service.title_en;
+                        desc = service.description_en;
+                        popularText = 'POPULAR';
+                    }
+
+                    const card = document.createElement('a');
+                    card.href = `booking.html?service=${service.id}`;
+                    // Updated classes for unified design: rounded-card (3xl), shadow-soft, border-slate-100
+                    card.className = `group bg-white rounded-card p-8 relative flex flex-col items-center text-center cursor-pointer border hover:-translate-y-1 transition-all duration-300 ${service.isPopular ? 'border-primary/20 shadow-md ring-1 ring-primary/10' : 'border-slate-100 shadow-soft hover:shadow-lg'}`;
+
+                    let badgeHTML = '';
+                    if (service.isPopular) {
+                        badgeHTML = `<span class="absolute -top-3 bg-gradient-to-r from-primary to-blue-500 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-sm">${popularText}</span>`;
+                    }
+
+                    card.innerHTML = `
+                        ${badgeHTML}
+                        <div class="w-16 h-16 bg-blue-50 text-primary rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                            <i data-lucide="${service.iconName}" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-secondary mb-3 group-hover:text-primary transition-colors">${title}</h3>
+                        <p class="text-sm font-sans text-slate-500 mb-6 flex-1 text-center leading-relaxed">${desc}</p>
+                        <div class="border-t border-slate-50 w-full pt-4">
+                            <span class="text-primary font-bold font-display">${service.price}</span>
+                        </div>
+                    `;
+                    grid.appendChild(card);
+                });
+                lucide.createIcons();
+            }
+        }
+
+        const observer = new MutationObserver(() => {
+            renderServices(document.getElementById('search-input').value);
+        });
+        observer.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+
+        // Initial Render
+        renderServices();
+
+        // Search Logic
+        document.getElementById('search-input').addEventListener('input', (e) => {
+            renderServices(e.target.value);
+        });
+    </script>
+    <script src="js/i18n.js"></script>
+    <!-- AI Chatbot Integration -->
+    <script src="js/chipp-chatbot.js"></script>
+</body>
+
+</html>

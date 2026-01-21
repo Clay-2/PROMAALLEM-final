@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr" class="h-full">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. ProMaallem - Assistant IA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gray-50 h-full flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-200 px-4 py-3 shadow-sm flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-3">
+            <a href="index.html" class="p-2 -ml-2 rounded-full hover:bg-gray-100 transition text-gray-600">
+                <i data-lucide="arrow-left" class="w-6 h-6"></i>
+            </a>
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-white">
+                    <i data-lucide="bot" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h1 class="font-bold text-gray-900 leading-tight">Dr. ProMaallem</h1>
+                    <p class="text-xs text-green-600 font-medium">Assistant Chipp.ai</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Full Screen Iframe -->
+    <main class="flex-1 relative w-full h-full">
+        <iframe src="https://customaiassistant-10036897.chipp.ai" class="absolute inset-0 w-full h-full border-0"
+            allow="microphone;" title="Assistant ProMaallem">
+        </iframe>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

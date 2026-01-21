@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="fr" class="bg-slate-50">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Espace Maallem | ProMaallem</title>
+
+    <!-- Design System Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Config -->
+    <script src="js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        /* Pulse Animation for SOS */
+        @keyframes emergency-pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(239, 68, 68, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+            }
+        }
+
+        .animate-sos {
+            animation: emergency-pulse 2s infinite;
+        }
+
+        /* Card Slide In Animation */
+        @keyframes slide-up {
+            from {
+                transform: translateY(100%);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .slide-up-card {
+            animation: slide-up 0.4s ease-out forwards;
+        }
+
+        /* Toggle Switch Custom Styling */
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #10B981;
+        }
+
+        .toggle-checkbox:checked+.toggle-label {
+            background-color: #10B981;
+        }
+    </style>
+</head>
+
+<body class="font-sans text-slate-800 bg-slate-50 pb-24 selection:bg-primary selection:text-white mobile-app-feel">
+
+    <!-- Header / Top Bar -->
+    <header
+        class="bg-white/90 backdrop-blur-md px-5 py-4 shadow-sm sticky top-0 z-40 flex justify-between items-center border-b border-slate-100">
+        <div class="flex items-center gap-3">
+            <div
+                class="w-10 h-10 rounded-full bg-slate-100 overflow-hidden border-2 border-white shadow-sm ring-1 ring-slate-100">
+                <!-- Avatar Placeholder -->
+                <div class="w-full h-full bg-secondary flex items-center justify-center text-white font-bold text-sm">
+                    YM</div>
+            </div>
+            <div>
+                <h1 class="text-lg font-display font-bold leading-tight text-secondary">Bonjour, Youssef</h1>
+                <div class="flex items-center gap-1.5 text-xs text-slate-500 font-medium">
+                    <div class="flex items-center text-yellow-500">
+                        <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                        <span class="ml-0.5 font-bold text-slate-700">4.9/5</span>
+                    </div>
+                    <span>• Expert Plombier</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Notification Bell -->
+        <button class="relative p-2 text-slate-400 hover:text-primary transition-colors hover:bg-slate-50 rounded-full">
+            <i data-lucide="bell" class="w-6 h-6"></i>
+            <span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-urgence rounded-full border-2 border-white"></span>
+        </button>
+    </header>
+
+    <!-- Availability Switch Details -->
+    <div class="bg-white px-5 pb-6 pt-2 mb-4 shadow-sm rounded-b-[2rem] border-b border-slate-100">
+        <div class="flex items-center justify-between bg-slate-50 p-4 rounded-2xl border border-slate-100">
+            <div>
+                <span id="status-text" class="block font-bold text-lg text-slate-400 font-display">Hors Ligne</span>
+                <span id="status-subtext" class="text-xs text-slate-400 font-medium">Vous ne recevez pas de
+                    missions</span>
+            </div>
+
+            <!-- Toggle Component -->
+            <div class="relative inline-block w-16 align-middle select-none transition duration-200 ease-in">
+                <input type="checkbox" name="toggle" id="availability-toggle"
+                    class="toggle-checkbox absolute block w-8 h-8 rounded-full bg-white border-4 border-slate-300 appearance-none cursor-pointer z-10 transition-all duration-300 left-0 checked:left-auto checked:right-0 checked:border-green-500" />
+                <label for="availability-toggle"
+                    class="toggle-label block overflow-hidden h-8 rounded-full bg-slate-300 cursor-pointer transition-colors duration-300"></label>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="px-4 space-y-6">
+
+        <!-- WALLET SUMMARY -->
+        <section>
+            <h2 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-3 px-1">Mon Portefeuille</h2>
+            <div class="grid grid-cols-2 gap-3">
+                <!-- Today -->
+                <div
+                    class="bg-white p-5 rounded-[1.5rem] shadow-sm border border-slate-100 relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-primary"></div>
+                    <span class="text-xs text-slate-400 font-medium">Aujourd'hui</span>
+                    <div class="text-2xl font-display font-bold text-secondary mt-1">450 <span
+                            class="text-sm font-normal text-slate-400">DH</span></div>
+                    <div
+                        class="text-xs text-emerald-600 font-bold flex items-center gap-1 mt-2 bg-emerald-50 w-fit px-2 py-0.5 rounded-full">
+                        <i data-lucide="trending-up" class="w-3 h-3"></i> +12%
+                    </div>
+                </div>
+                <!-- Week -->
+                <div
+                    class="bg-white p-5 rounded-[1.5rem] shadow-sm border border-slate-100 relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-purple-500"></div>
+                    <span class="text-xs text-slate-400 font-medium">Cette Semaine</span>
+                    <div class="text-2xl font-display font-bold text-secondary mt-1">2,800 <span
+                            class="text-sm font-normal text-slate-400">DH</span></div>
+                    <div class="text-xs text-slate-400 mt-2 font-medium">14 Missions</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOS ALERT CONTAINER (Hidden by default, injected by JS) -->
+        <div id="sos-container" class="fixed inset-x-4 top-24 z-[60] hidden">
+            <!-- Content Injected Here -->
+        </div>
+
+        <!-- JOB HISTORY -->
+        <section>
+            <div class="flex justify-between items-end mb-3 px-1">
+                <h2 class="text-xs font-bold text-slate-400 uppercase tracking-widest">Dernières Interventions</h2>
+                <a href="#" class="text-primary text-sm font-bold hover:text-blue-700 transition-colors">Tout voir</a>
+            </div>
+
+            <div class="space-y-3">
+                <!-- Job Card 1 -->
+                <div class="bg-white p-4 rounded-[1.5rem] shadow-sm border border-slate-100 flex flex-col gap-3">
+                    <div class="flex justify-between items-start">
+                        <div class="flex gap-3">
+                            <div
+                                class="w-12 h-12 rounded-2xl bg-blue-50 flex items-center justify-center text-primary shadow-sm">
+                                <i data-lucide="droplet" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-secondary text-lg leading-tight">Fuite Lavabo SDB</h3>
+                                <p class="text-xs text-slate-500 mt-1 font-medium">Hier • 14:30 • Maârif, Casablanca</p>
+                            </div>
+                        </div>
+                        <span
+                            class="bg-emerald-50 text-emerald-700 border border-emerald-100 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wide">Terminé</span>
+                    </div>
+                    <div class="flex items-center justify-between border-t border-slate-100 pt-3 mt-1">
+                        <div class="text-lg font-bold text-secondary font-display">150 DH</div>
+                        <div
+                            class="flex items-center gap-1 text-sm bg-yellow-50 px-2 py-0.5 rounded-lg border border-yellow-100">
+                            <span class="font-bold text-yellow-700">5.0</span>
+                            <i data-lucide="star" class="w-3.5 h-3.5 text-yellow-500 fill-current"></i>
+                        </div>
+                    </div>
+                    <!-- Client Review -->
+                    <div
+                        class="bg-slate-50 p-3 rounded-xl text-xs text-slate-600 italic font-medium border border-slate-100">
+                        "Très professionnel et rapide. Je recommande Youssef !"
+                    </div>
+                </div>
+
+                <!-- Job Card 2 -->
+                <div class="bg-white p-4 rounded-[1.5rem] shadow-sm border border-slate-100 flex flex-col gap-3">
+                    <div class="flex justify-between items-start">
+                        <div class="flex gap-3">
+                            <div
+                                class="w-12 h-12 rounded-2xl bg-orange-50 flex items-center justify-center text-orange-600 shadow-sm">
+                                <i data-lucide="wrench" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-secondary text-lg leading-tight">Remplacement Siphon</h3>
+                                <p class="text-xs text-slate-500 mt-1 font-medium">14 Jan • 09:15 • Bourgogne, Casa</p>
+                            </div>
+                        </div>
+                        <span
+                            class="bg-emerald-50 text-emerald-700 border border-emerald-100 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wide">Terminé</span>
+                    </div>
+                    <div class="flex items-center justify-between border-t border-slate-100 pt-3 mt-1">
+                        <div class="text-lg font-bold text-secondary font-display">200 DH</div>
+                        <div
+                            class="flex items-center gap-1 text-sm bg-yellow-50 px-2 py-0.5 rounded-lg border border-yellow-100">
+                            <span class="font-bold text-yellow-700">4.8</span>
+                            <i data-lucide="star" class="w-3.5 h-3.5 text-yellow-500 fill-current"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav
+        class="fixed bottom-0 w-full bg-white/90 backdrop-blur-lg border-t border-slate-100 pb-safe pt-2 px-6 flex justify-between items-center z-50 h-[5.5rem] shadow-[0_-4px_20px_-5px_rgba(0,0,0,0.05)]">
+        <a href="#" class="flex flex-col items-center gap-1 text-primary group">
+            <div class="p-1 rounded-xl bg-blue-50 group-hover:bg-blue-100 transition-colors">
+                <i data-lucide="home" class="w-6 h-6"></i>
+            </div>
+            <span class="text-[10px] font-bold">Accueil</span>
+        </a>
+        <a href="#" class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition group">
+            <div class="p-1 rounded-xl group-hover:bg-slate-50 transition-colors">
+                <i data-lucide="calendar" class="w-6 h-6"></i>
+            </div>
+            <span class="text-[10px] font-bold">Planning</span>
+        </a>
+        <div class="relative -top-8">
+            <button
+                class="bg-secondary text-white w-16 h-16 rounded-full flex items-center justify-center shadow-lg shadow-blue-900/40 hover:scale-105 transition active:scale-95 border-4 border-slate-50 ring-2 ring-slate-100">
+                <i data-lucide="qr-code" class="w-7 h-7"></i>
+            </button>
+        </div>
+        <a href="#" class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition group">
+            <div class="p-1 rounded-xl group-hover:bg-slate-50 transition-colors">
+                <i data-lucide="message-square" class="w-6 h-6"></i>
+            </div>
+            <span class="text-[10px] font-bold">Messages</span>
+        </a>
+        <a href="#" class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition group">
+            <div class="p-1 rounded-xl group-hover:bg-slate-50 transition-colors">
+                <i data-lucide="user" class="w-6 h-6"></i>
+            </div>
+            <span class="text-[10px] font-bold">Profil</span>
+        </a>
+    </nav>
+
+    <script>
+        // --- 1. ICONS ---
+        lucide.createIcons();
+
+        // --- 2. AVAILABILITY SWITCH LOGIC ---
+        const toggle = document.getElementById('availability-toggle');
+        const statusText = document.getElementById('status-text');
+        const statusSubtext = document.getElementById('status-subtext');
+        let isOnline = false;
+
+        toggle.addEventListener('change', (e) => {
+            isOnline = e.target.checked;
+            if (isOnline) {
+                statusText.textContent = "Prêt pour missions SOS";
+                statusText.className = "block font-bold text-lg text-emerald-600 font-display";
+                statusSubtext.textContent = "Recherche d'urgences à proximité...";
+
+                // Trigger Simulation
+                setTimeout(simulateSOSAlert, 3000); // Wait 3s then simulate alert
+            } else {
+                statusText.textContent = "Hors Ligne";
+                statusText.className = "block font-bold text-lg text-slate-400 font-display";
+                statusSubtext.textContent = "Vous ne recevez pas de missions";
+
+                // Clear any existing alerts
+                document.getElementById('sos-container').innerHTML = '';
+                document.getElementById('sos-container').classList.add('hidden');
+            }
+        });
+
+        // --- 3. SIMULATE SOS ALERT ---
+        function simulateSOSAlert() {
+            if (!isOnline) return;
+
+            const container = document.getElementById('sos-container');
+            container.classList.remove('hidden');
+
+            // Play Sound (Optional - Browser blocks autoaudio usually, but we can try or skip)
+            // const audio = new Audio('alert.mp3'); audio.play().catch(e => console.log(e));
+
+            container.innerHTML = `
+                <div class="bg-white rounded-[2rem] overflow-hidden shadow-2xl border border-urgence/20 animate-sos slide-up-card ring-1 ring-slate-100">
+                    <!-- Timer / Header -->
+                    <div class="bg-urgence text-white px-6 py-4 flex justify-between items-center shadow-lg z-10 relative">
+                        <div class="flex items-center gap-2.5 font-bold uppercase tracking-wider text-sm">
+                            <i data-lucide="siren" class="w-5 h-5 animate-pulse"></i>
+                            NOUVELLE URGENCE
+                        </div>
+                        <div class="font-mono font-bold text-xl tabular-nums">00:59</div>
+                    </div>
+
+                    <div class="p-6">
+                        <!-- Problem Title -->
+                        <h3 class="text-2xl font-display font-bold text-secondary mb-1">Fuite d'eau majeure</h3>
+                        <p class="text-slate-500 text-sm mb-6 font-medium">Cuisine • Inondation Possible</p>
+
+                        <!-- Details Grid -->
+                        <div class="grid grid-cols-2 gap-4 mb-8">
+                            <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                                <span class="text-[10px] text-slate-400 uppercase font-bold block mb-1.5 tracking-wide">Distance</span>
+                                <div class="flex items-center gap-1.5 font-bold text-secondary">
+                                    <i data-lucide="map-pin" class="w-4 h-4 text-primary"></i>
+                                    1.2 km (5 min)
+                                </div>
+                            </div>
+                            <div class="bg-emerald-50 p-4 rounded-2xl border border-emerald-100">
+                                <span class="text-[10px] text-emerald-600/80 uppercase font-bold block mb-1.5 tracking-wide">Gain Garanti</span>
+                                <div class="flex items-center gap-1.5 font-bold text-emerald-700">
+                                    <i data-lucide="banknote" class="w-4 h-4"></i>
+                                    250 DH
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Actions -->
+                        <div class="flex gap-4">
+                            <button onclick="rejectJob()" class="flex-1 py-4.5 rounded-xl font-bold text-slate-500 bg-slate-100 hover:bg-slate-200 transition-colors">
+                                Ignorer
+                            </button>
+                            <button onclick="acceptJob()" class="flex-[2] py-4.5 rounded-xl font-bold text-white bg-primary shadow-lg shadow-blue-500/30 hover:bg-blue-600 transition-all transform active:scale-[0.98] flex items-center justify-center gap-2">
+                                ACCEPTER
+                                <i data-lucide="check-circle" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            lucide.createIcons();
+        }
+
+        function acceptJob() {
+            const container = document.getElementById('sos-container');
+            container.innerHTML = `
+                <div class="bg-emerald-600 rounded-[2rem] p-8 text-center text-white shadow-2xl slide-up-card">
+                    <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6 backdrop-blur-sm shadow-inner ring-4 ring-white/10">
+                        <i data-lucide="check" class="w-10 h-10 text-white"></i>
+                    </div>
+                    <h2 class="text-2xl font-display font-bold mb-2">Mission Acceptée !</h2>
+                    <p class="text-emerald-100 mb-8 font-medium">Le client est notifié de votre arrivée.</p>
+                    <button onclick="location.href='tracking.html'" class="w-full bg-white text-emerald-700 font-bold py-4 rounded-xl shadow-lg hover:bg-emerald-50 transition-colors flex items-center justify-center gap-2">
+                        <i data-lucide="navigation" class="w-5 h-5"></i>
+                        Démarrer la navigation
+                    </button>
+                </div>
+            `;
+            lucide.createIcons();
+        }
+
+        function rejectJob() {
+            document.getElementById('sos-container').classList.add('hidden');
+            document.getElementById('sos-container').innerHTML = '';
+        }
+    </script>
+</body>
+
+</html>

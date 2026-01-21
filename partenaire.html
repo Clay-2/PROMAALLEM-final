@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devenir Partenaire | ProMaallem</title>
+
+    <!-- Design System Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Config -->
+    <script src="js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-background text-slate-800 font-sans antialiased selection:bg-primary selection:text-white">
+
+    <!-- Glassmorphism Navbar (Standard) -->
+    <nav class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="index.html"
+                    class="flex-shrink-0 flex items-center gap-2 cursor-pointer hover:opacity-80 transition">
+                    <img src="logo-promaallem.png" alt="ProMaallem" class="h-10 w-auto">
+                    <span class="font-display font-bold text-xl text-secondary tracking-tight">ProMaallem</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html"
+                        class="text-sm font-medium text-slate-500 hover:text-primary transition">Accueil</a>
+                    <a href="services.html"
+                        class="text-sm font-medium text-slate-500 hover:text-primary transition">Services</a>
+                    <a href="artisans.html" class="text-sm font-medium text-slate-500 hover:text-primary transition">Nos
+                        Experts</a>
+                    <a href="about.html" class="text-sm font-medium text-slate-500 hover:text-primary transition">À
+                        propos</a>
+                </div>
+
+                <!-- Actions -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="login.html"
+                        class="text-sm font-bold text-secondary hover:text-primary transition">Connexion</a>
+                    <a href="#register"
+                        class="bg-primary text-white text-sm font-bold px-6 py-3 rounded-full shadow-lg shadow-blue-500/30 hover:shadow-blue-500/50 hover:-translate-y-0.5 transition-all duration-300">
+                        Devenir Partenaire
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-secondary hover:bg-slate-50 p-2 rounded-full transition">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Spacer for fixed Nav -->
+    <div class="h-20"></div>
+
+    <!-- Hero Section -->
+    <section class="relative pt-24 pb-20 px-6 overflow-hidden">
+        <!-- Background Decor -->
+        <div class="absolute inset-0 z-0 text-slate-900/[0.03]">
+            <div class="absolute inset-0 hero-pattern opacity-[0.5]"></div>
+            <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-blue-50/50 to-transparent"></div>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <div
+                class="inline-flex items-center gap-2 bg-blue-50 text-primary px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wide mb-8 shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span> Recrutement Ouvert
+            </div>
+
+            <h1
+                class="text-5xl md:text-6xl font-display font-extrabold text-secondary mb-6 leading-[1.15] tracking-tight">
+                Rejoignez l'élite des Maallems du Maroc. <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Valorisez votre
+                    expertise.</span>
+            </h1>
+
+            <p class="text-lg md:text-xl text-slate-500 mb-10 leading-relaxed max-w-2xl mx-auto font-medium">
+                Arrêtez de chercher des clients. ProMaallem vous trouve les meilleurs chantiers, sécurise vos paiements
+                et booste votre réputation.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#register"
+                    class="w-full sm:w-auto bg-primary text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-600 transition-all shadow-lg shadow-blue-500/30 transform hover:-translate-y-1 group">
+                    Je veux devenir un Maallem Pro
+                    <i data-lucide="arrow-right"
+                        class="w-5 h-5 inline-block ml-2 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+
+            <!-- Social Proof -->
+            <div class="mt-12 flex flex-col items-center justify-center gap-3">
+                <div class="flex -space-x-3">
+                    <!-- Placeholder Avatars -->
+                    <div
+                        class="w-10 h-10 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center text-xs font-bold text-slate-500 overflow-hidden">
+                        <img src="https://i.pravatar.cc/100?img=11" alt="" class="w-full h-full object-cover"></div>
+                    <div
+                        class="w-10 h-10 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center text-xs font-bold text-slate-500 overflow-hidden">
+                        <img src="https://i.pravatar.cc/100?img=12" alt="" class="w-full h-full object-cover"></div>
+                    <div
+                        class="w-10 h-10 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center text-xs font-bold text-slate-500 overflow-hidden">
+                        <img src="https://i.pravatar.cc/100?img=13" alt="" class="w-full h-full object-cover"></div>
+                    <div
+                        class="w-10 h-10 rounded-full border-2 border-white bg-blue-50 flex items-center justify-center text-xs font-bold text-primary">
+                        +450</div>
+                </div>
+                <span class="text-sm font-semibold text-slate-400">Maallems actifs sur la plateforme</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avantages (Pourquoi ProMaallem ?) -->
+    <section class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl font-display font-bold text-secondary text-center mb-16">Pourquoi choisir ProMaallem ?
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Carte 1 -->
+                <div
+                    class="p-10 rounded-[2rem] bg-white border border-slate-100 shadow-premium hover:-translate-y-2 transition-all group">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="shield-check" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold font-display text-secondary mb-3">Paiement 100% Garanti</h3>
+                    <p class="text-slate-500 leading-relaxed font-medium">
+                        Fini les factures impayées. Les clients paient en ligne avant l'intervention. Votre argent est
+                        sécurisé.
+                    </p>
+                </div>
+
+                <!-- Carte 2 -->
+                <div
+                    class="p-10 rounded-[2rem] bg-white border border-slate-100 shadow-premium hover:-translate-y-2 transition-all group">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="award" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold font-display text-secondary mb-3">Réseau Premium</h3>
+                    <p class="text-slate-500 leading-relaxed font-medium">
+                        Accédez à des clients sérieux qui recherchent la qualité, pas le prix le plus bas. Valorisez
+                        votre savoir-faire.
+                    </p>
+                </div>
+
+                <!-- Carte 3 -->
+                <div
+                    class="p-10 rounded-[2rem] bg-white border border-slate-100 shadow-premium hover:-translate-y-2 transition-all group">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="headset" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold font-display text-secondary mb-3">Support Dédié 24/7</h3>
+                    <p class="text-slate-500 leading-relaxed font-medium">
+                        Notre équipe (Hiba, Oussama, Meryem) est là pour gérer les litiges et vous assister à tout
+                        moment.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Processus (Dark Section) -->
+    <section class="py-24 bg-secondary text-white relative overflow-hidden">
+        <!-- Background Decor -->
+        <div
+            class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <h2 class="text-3xl font-display font-bold text-center mb-20">Comment ça marche ?</h2>
+
+            <div class="grid md:grid-cols-4 gap-12 relative">
+                <!-- Step 1 -->
+                <div class="text-center relative z-10 group">
+                    <div
+                        class="w-20 h-20 bg-white/10 backdrop-blur border border-white/20 rounded-full flex items-center justify-center text-3xl font-bold mb-6 mx-auto group-hover:bg-primary group-hover:border-primary transition-colors">
+                        1</div>
+                    <h3 class="font-bold text-xl mb-2 font-display">Inscription</h3>
+                    <p class="text-sm text-blue-200">Remplissez le formulaire en 2 min</p>
+                </div>
+
+                <!-- Connectors -->
+                <div
+                    class="hidden md:block absolute top-[2.5rem] left-[20%] w-[10%] border-t-2 border-dashed border-white/20">
+                </div>
+
+                <!-- Step 2 -->
+                <div class="text-center relative z-10 group">
+                    <div
+                        class="w-20 h-20 bg-white/10 backdrop-blur border border-white/20 rounded-full flex items-center justify-center text-3xl font-bold mb-6 mx-auto group-hover:bg-primary group-hover:border-primary transition-colors">
+                        2</div>
+                    <h3 class="font-bold text-xl mb-2 font-display">Vérification</h3>
+                    <p class="text-sm text-blue-200">Envoi dossier & QR Code</p>
+                </div>
+
+                <!-- Connectors -->
+                <div
+                    class="hidden md:block absolute top-[2.5rem] left-[45%] w-[10%] border-t-2 border-dashed border-white/20">
+                </div>
+
+                <!-- Step 3 -->
+                <div class="text-center relative z-10 group">
+                    <div
+                        class="w-20 h-20 bg-white/10 backdrop-blur border border-white/20 rounded-full flex items-center justify-center text-3xl font-bold mb-6 mx-auto group-hover:bg-primary group-hover:border-primary transition-colors">
+                        3</div>
+                    <h3 class="font-bold text-xl mb-2 font-display">Formation</h3>
+                    <p class="text-sm text-blue-200">Signature Charte Qualité</p>
+                </div>
+
+                <!-- Connectors -->
+                <div
+                    class="hidden md:block absolute top-[2.5rem] left-[70%] w-[10%] border-t-2 border-dashed border-white/20">
+                </div>
+
+                <!-- Step 4 -->
+                <div class="text-center relative z-10 group">
+                    <div
+                        class="w-20 h-20 bg-primary text-white rounded-full flex items-center justify-center text-3xl font-bold mb-6 mx-auto shadow-lg shadow-blue-500/50 scale-110">
+                        <i data-lucide="check" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2 font-display">C'est parti !</h3>
+                    <p class="text-sm text-blue-200">Recevez vos premières missions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulaire -->
+    <section id="register" class="py-24 bg-slate-50">
+        <div class="max-w-xl mx-auto px-6">
+            <div class="bg-white rounded-[2rem] shadow-xl p-8 md:p-12 border border-slate-100 relative overflow-hidden">
+                <!-- Top Decor -->
+                <div class="absolute top-0 left-0 w-full h-2 bg-primary"></div>
+
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-display font-bold text-secondary mb-2">Candidature Rapide</h2>
+                    <p class="text-slate-500 font-medium">Rejoignez-nous. Aucune réponse sous 24h.</p>
+                </div>
+
+                <form class="space-y-5">
+                    <div class="group">
+                        <label class="block text-xs font-bold uppercase text-slate-500 mb-2 ml-1">Nom Complet</label>
+                        <input type="text" placeholder="Ex: Karim Bennani"
+                            class="w-full bg-slate-50 border-slate-100 rounded-2xl px-5 py-4 font-medium focus:bg-white focus:ring-4 focus:ring-blue-500/10 focus:border-primary outline-none transition-all placeholder:text-slate-400">
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-500 mb-2 ml-1">Ville</label>
+                            <div class="relative">
+                                <select
+                                    class="w-full bg-slate-50 border-slate-100 rounded-2xl px-5 py-4 font-medium focus:bg-white focus:ring-4 focus:ring-blue-500/10 focus:border-primary outline-none transition-all appearance-none cursor-pointer">
+                                    <option>Casablanca</option>
+                                    <option>Rabat</option>
+                                    <option>Marrakech</option>
+                                    <option>Tanger</option>
+                                </select>
+                                <i data-lucide="chevron-down"
+                                    class="absolute right-4 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400 pointer-events-none"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-500 mb-2 ml-1">Expérience</label>
+                            <div class="relative">
+                                <select
+                                    class="w-full bg-slate-50 border-slate-100 rounded-2xl px-5 py-4 font-medium focus:bg-white focus:ring-4 focus:ring-blue-500/10 focus:border-primary outline-none transition-all appearance-none cursor-pointer">
+                                    <option>1-3 ans</option>
+                                    <option>3-5 ans</option>
+                                    <option>+5 ans</option>
+                                    <option>+10 ans</option>
+                                </select>
+                                <i data-lucide="chevron-down"
+                                    class="absolute right-4 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400 pointer-events-none"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-slate-500 mb-2 ml-1">Spécialité</label>
+                        <div class="relative">
+                            <select
+                                class="w-full bg-slate-50 border-slate-100 rounded-2xl px-5 py-4 font-medium focus:bg-white focus:ring-4 focus:ring-blue-500/10 focus:border-primary outline-none transition-all appearance-none cursor-pointer">
+                                <option>Plomberie</option>
+                                <option>Électricité</option>
+                                <option>Peinture</option>
+                                <option>Climatisation</option>
+                                <option>Serrurerie</option>
+                                <option>Femme de Ménage</option>
+                            </select>
+                            <i data-lucide="chevron-down"
+                                class="absolute right-4 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400 pointer-events-none"></i>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-slate-500 mb-2 ml-1">Téléphone</label>
+                        <input type="tel" placeholder="06..."
+                            class="w-full bg-slate-50 border-slate-100 rounded-2xl px-5 py-4 font-medium focus:bg-white focus:ring-4 focus:ring-blue-500/10 focus:border-primary outline-none transition-all placeholder:text-slate-400">
+                    </div>
+
+                    <button type="button"
+                        onclick="alert('Merci ! Votre candidature a été envoyée. Hiba de notre équipe vous contactera sous 24h.')"
+                        class="w-full bg-primary text-white py-4 rounded-[1.5rem] font-bold text-lg hover:bg-blue-600 hover:-translate-y-1 transition-all shadow-lg shadow-blue-500/30 mt-6 flex items-center justify-center gap-2">
+                        Envoyer ma candidature <i data-lucide="send" class="w-5 h-5"></i>
+                    </button>
+
+                    <p class="text-center text-xs text-slate-400 mt-4 flex items-center justify-center gap-1">
+                        <i data-lucide="lock" class="w-3 h-3"></i> Vos données sont 100% sécurisées.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Standard) -->
+    <footer class="bg-secondary text-slate-300 py-16">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-1">
+                <a href="index.html" class="inline-flex items-center gap-2 mb-6 group">
+                    <img src="logo-promaallem.png" alt="ProMaallem"
+                        class="h-8 w-auto brightness-0 invert opacity-90 group-hover:opacity-100 transition">
+                    <span class="font-display font-bold text-xl text-white tracking-tight">ProMaallem</span>
+                </a>
+                <p class="text-sm leading-relaxed text-slate-400 mb-6">La plateforme de référence pour tous vos travaux
+                    à domicile au Maroc. Qualité, confiance et rapidité.</p>
+                <div class="flex items-center gap-4">
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="linkedin" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Liens Utiles</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="about.html" class="hover:text-primary transition-colors flex items-center gap-2">Qui
+                            sommes-nous</a></li>
+                    <li><a href="services.html"
+                            class="hover:text-primary transition-colors flex items-center gap-2">Services</a></li>
+                    <li><a href="artisans.html" class="hover:text-primary transition-colors flex items-center gap-2">Nos
+                            Experts</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Légal</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#" class="hover:text-primary transition-colors">Conditions Générales</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors">Politique de confidentialité</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Contact</h4>
+                <ul class="space-y-4 text-sm">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="mail" class="w-4 h-4 mt-1 text-primary"></i>
+                        <span class="text-slate-400">contact@promaallem.ma</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="phone" class="w-4 h-4 mt-1 text-primary"></i>
+                        <span class="text-slate-400">+212 5 22 00 00 00</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+            <p>&copy; 2026 ProMaallem. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="js/i18n.js"></script>
+    <script src="js/chipp-chatbot.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facture #INV-2026-001 | ProMaallem</title>
+    <!-- Design System Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* Base Print Styles for Invoice */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #F8FAFC;
+            font-family: 'Inter', sans-serif;
+            color: #1e293b;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .invoice-container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #FFFFFF;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border-radius: 0;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Header */
+        .header {
+            background-color: #03045E;
+            /* Night Blue */
+            padding: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Subtle Pattern Overlay */
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(#4361EE 0.5px, transparent 0.5px);
+            background-size: 10px 10px;
+            opacity: 0.1;
+        }
+
+        .logo {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -1px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .invoice-meta {
+            text-align: right;
+            position: relative;
+            z-index: 10;
+        }
+
+        .invoice-title {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            opacity: 0.8;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .invoice-number {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        /* Content */
+        .content {
+            padding: 50px 40px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #94A3B8;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .info-block p {
+            margin: 4px 0;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #475569;
+        }
+
+        .info-block strong {
+            color: #0f172a;
+            font-weight: 600;
+            font-size: 15px;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        /* Artisan Badge */
+        .artisan-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background-color: #ECFDF5;
+            color: #059669;
+            /* Emerald 600 */
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 700;
+            margin-top: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 40px;
+        }
+
+        th {
+            text-align: left;
+            padding: 15px;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #64748B;
+            font-weight: 700;
+            border-bottom: 2px solid #E2E8F0;
+            background-color: #F8FAFC;
+        }
+
+        td {
+            padding: 20px 15px;
+            border-bottom: 1px solid #F1F5F9;
+            font-size: 14px;
+            color: #334155;
+        }
+
+        .col-right {
+            text-align: right;
+        }
+
+        .item-desc strong {
+            color: #0f172a;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        /* Totals */
+        .totals {
+            margin-left: auto;
+            width: 320px;
+        }
+
+        .total-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            font-size: 14px;
+            color: #64748B;
+        }
+
+        .total-row span:last-child {
+            color: #0f172a;
+            font-weight: 600;
+        }
+
+        .grand-total {
+            border-top: 2px solid #03045E;
+            padding-top: 20px;
+            margin-top: 10px;
+            font-size: 18px;
+            font-weight: 800;
+            color: #03045E;
+            /* Night Blue */
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .grand-total span:last-child {
+            color: #4361EE;
+            /* Royal Blue */
+        }
+
+        /* Stamp */
+        .stamp-container {
+            position: absolute;
+            bottom: 160px;
+            left: 60px;
+            transform: rotate(-15deg);
+        }
+
+        .stamp {
+            border: 4px solid #10B981;
+            /* Emerald 500 */
+            color: #10B981;
+            padding: 15px 40px;
+            font-size: 24px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 6px;
+            border-radius: 12px;
+            opacity: 0.2;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            mask-image: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/8399/grunge.png');
+            -webkit-mask-image: url('https://s3-us-west-2.amazonaws.com/s.cdpn.io/8399/grunge.png');
+            mix-blend-mode: multiply;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #F8FAFC;
+            padding: 40px;
+            text-align: center;
+            font-size: 12px;
+            color: #94A3B8;
+            border-top: 1px solid #E2E8F0;
+        }
+
+        .guarantee {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 12px;
+            color: #03045E;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 0.5px;
+        }
+
+        /* Print Button Styles */
+        .print-btn-container {
+            text-align: center;
+            margin-bottom: 30px;
+            margin-top: 30px;
+        }
+
+        .btn-print {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #4361EE;
+            /* Royal Blue */
+            color: white;
+            padding: 14px 28px;
+            border-radius: 9999px;
+            border: none;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 10px 15px -3px rgba(67, 97, 238, 0.3);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-print:hover {
+            background: #3651d4;
+            transform: translateY(-2px);
+            box-shadow: 0 15px 20px -5px rgba(67, 97, 238, 0.4);
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .invoice-container {
+                box-shadow: none;
+                margin: 0;
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .btn-print,
+            .print-btn-container {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="print-btn-container">
+        <button class="btn-print" onclick="window.print()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            Imprimer la facture
+        </button>
+    </div>
+
+    <div class="invoice-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">ProMaallem.</div>
+            <div class="invoice-meta">
+                <div class="invoice-title">Facture Officielle</div>
+                <div class="invoice-number">#INV-2026-001</div>
+                <div style="font-size: 13px; opacity: 0.9; margin-top: 6px; font-weight: 500;">Date: 14 Jan. 2026</div>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <div class="content">
+
+            <div class="grid-2">
+                <!-- Client -->
+                <div class="info-block">
+                    <div class="section-title">Facturé à</div>
+                    <strong>M. Karim Alaoui</strong>
+                    <p>Appt 4, Immeuble 12<br>Résidence Les Fleurs, Maârif<br>Casablanca, Maroc</p>
+                    <p style="margin-top: 10px; color: #4361EE; font-weight: 600;">+212 6 00 00 00 00</p>
+                </div>
+
+                <!-- Artisan -->
+                <div class="info-block">
+                    <div class="section-title">Intervention par</div>
+                    <strong>Ahmed El Mansouri</strong>
+                    <p>Plomberie & Chauffage</p>
+                    <div class="artisan-badge">
+                        <span>★</span> Artisan Certifié
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table -->
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 50%;">Description</th>
+                        <th class="col-right">Qté</th>
+                        <th class="col-right">Prix Unitaire</th>
+                        <th class="col-right">Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="item-desc">
+                            <strong>Réparation Fuite d'Eau (Urgence)</strong>
+                            <span style="font-size: 13px; color: #64748B;">Diagnostic, remplacement joint et
+                                soudure.</span>
+                        </td>
+                        <td class="col-right">1</td>
+                        <td class="col-right">300.00 DH</td>
+                        <td class="col-right">300.00 DH</td>
+                    </tr>
+                    <tr>
+                        <td class="item-desc">
+                            <strong>Déplacement</strong>
+                            <span style="font-size: 13px; color: #64748B;">Forfait zone Casablanca centre.</span>
+                        </td>
+                        <td class="col-right">1</td>
+                        <td class="col-right">50.00 DH</td>
+                        <td class="col-right">50.00 DH</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Totals -->
+            <div class="totals">
+                <div class="total-row">
+                    <span>Sous-Total</span>
+                    <span>350.00 DH</span>
+                </div>
+                <div class="total-row">
+                    <span>TVA (20%)</span>
+                    <span>70.00 DH</span>
+                </div>
+                <div class="total-row grand-total">
+                    <span>Total TTC</span>
+                    <span>420.00 DH</span>
+                </div>
+            </div>
+
+            <!-- Stamp -->
+            <div class="stamp-container">
+                <div class="stamp">PAYÉ</div>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="guarantee">
+                <span>🛡️</span> Satisfaction 100% garantie par ProMaallem
+            </div>
+            <p>
+                ProMaallem SARL - Boulevard d'Anfa, Casablanca - ICE: 123456789<br>
+                Merci de votre confiance. Pour toute question : support@promaallem.ma
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

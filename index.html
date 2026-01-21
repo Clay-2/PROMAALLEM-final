@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProMaallem - L'Excellence des Services à Domicile</title>
+
+    <!-- Design System Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Config -->
+    <script src="js/tailwind-config.js"></script>
+
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .hero-pattern {
+            background-color: #F8FAFC;
+            background-image: radial-gradient(#4361EE 0.5px, transparent 0.5px), radial-gradient(#4361EE 0.5px, #F8FAFC 0.5px);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-slate-800 font-sans antialiased selection:bg-primary selection:text-white">
+
+    <!-- Glassmorphism Navbar -->
+    <nav class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer hover:opacity-80 transition">
+                    <img src="logo-promaallem.png" alt="ProMaallem" class="h-10 w-auto">
+                    <span class="font-display font-bold text-xl text-secondary tracking-tight">ProMaallem</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html"
+                        class="text-sm font-semibold text-secondary hover:text-primary transition">Accueil</a>
+                    <a href="services.html"
+                        class="text-sm font-medium text-slate-500 hover:text-primary transition">Services</a>
+                    <a href="artisans.html" class="text-sm font-medium text-slate-500 hover:text-primary transition">Nos
+                        Experts</a>
+                    <a href="about.html" class="text-sm font-medium text-slate-500 hover:text-primary transition">À
+                        propos</a>
+                </div>
+
+                <!-- Actions -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="login.html"
+                        class="text-sm font-bold text-secondary hover:text-primary transition">Connexion</a>
+                    <a href="signup.html"
+                        class="bg-primary text-white text-sm font-bold px-6 py-3 rounded-full shadow-lg shadow-blue-500/30 hover:shadow-blue-500/50 hover:-translate-y-0.5 transition-all duration-300">
+                        S'inscrire
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-secondary hover:bg-slate-50 p-2 rounded-full transition">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Spacer for fixed Nav -->
+    <div class="h-20"></div>
+
+    <!-- Hero Section -->
+    <div class="relative overflow-hidden pt-16 pb-24">
+        <!-- Background Decor -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 hero-pattern opacity-[0.4]"></div>
+            <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-blue-50/50 to-transparent"></div>
+            <div class="absolute top-1/2 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl animate-pulse"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 text-center">
+
+            <span
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 border border-blue-100 text-primary text-xs font-bold uppercase tracking-wide mb-8 animate-fade-in-up">
+                <span class="relative flex h-2 w-2">
+                    <span
+                        class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                </span>
+                La référence au Maroc
+            </span>
+
+            <h1
+                class="font-display font-extrabold text-5xl md:text-7xl text-secondary mb-8 leading-[1.1] tracking-tight">
+                Trouvez un artisan <br>
+                <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">d'excellence.</span>
+            </h1>
+
+            <p class="text-lg md:text-xl text-slate-500 mb-12 max-w-2xl mx-auto leading-relaxed">
+                Plomberie, électricité, rénovation... Confiez vos travaux aux meilleurs experts vérifiés de votre
+                région.
+            </p>
+
+            <!-- Premium Search Bar -->
+            <div class="w-full max-w-3xl mx-auto relative group">
+                <div
+                    class="absolute -inset-1 bg-gradient-to-r from-primary to-blue-300 rounded-[2rem] blur opacity-25 group-hover:opacity-40 transition duration-1000">
+                </div>
+                <div class="relative bg-white rounded-[2rem] shadow-premium p-2 flex items-center">
+                    <form onsubmit="handleSmartSearch(event)" class="flex-grow flex items-center">
+                        <div class="pl-6 text-slate-400">
+                            <i data-lucide="search" class="w-6 h-6"></i>
+                        </div>
+                        <input type="text" name="q"
+                            placeholder="De quoi avez-vous besoin ? (ex: Fuite d'eau, Peinture salon...)"
+                            class="w-full h-14 px-4 bg-transparent border-none focus:ring-0 text-slate-700 placeholder-slate-400 font-medium text-lg">
+                    </form>
+                    <button type="submit" onclick="document.querySelector('form').requestSubmit()"
+                        class="bg-secondary hover:bg-primary text-white px-8 py-4 rounded-[1.5rem] font-bold transition-all duration-300 shadow-lg flex items-center gap-2 transform active:scale-95">
+                        <span>Diagnostic IA</span>
+                        <i data-lucide="sparkles" class="w-5 h-5 text-yellow-300"></i>
+                    </button>
+                </div>
+
+                <!-- AI Loading & Results (Preserved logic) -->
+                <div id="ai-loading"
+                    class="hidden absolute top-full left-6 right-6 mt-4 bg-white/95 backdrop-blur rounded-2xl p-6 shadow-xl border border-slate-100 z-20 text-center">
+                    <div class="flex flex-col items-center gap-3">
+                        <div class="w-10 h-10 border-4 border-blue-100 border-t-primary rounded-full animate-spin">
+                        </div>
+                        <p class="font-medium text-primary">Analyse intelligente en cours...</p>
+                    </div>
+                </div>
+                <div id="ai-results-container" class="relative z-20 mx-4"></div>
+            </div>
+
+            <!-- Trust Tags -->
+            <div class="mt-10 flex flex-wrap justify-center gap-4 text-sm font-medium text-slate-500">
+                <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm border border-slate-100">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-green-500"></i>
+                    Artisans Vérifiés
+                </div>
+                <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm border border-slate-100">
+                    <i data-lucide="clock" class="w-4 h-4 text-primary"></i>
+                    Intervention Rapide
+                </div>
+                <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm border border-slate-100">
+                    <i data-lucide="credit-card" class="w-4 h-4 text-secondary"></i>
+                    Paiement Sécurisé
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mode Urgence (Mode Commando) -->
+    <section class="max-w-5xl mx-auto px-4 -mt-10 relative z-10 mb-20">
+        <div class="bg-white rounded-3xl shadow-xl p-8 border-2 border-red-50 relative overflow-hidden">
+            <!-- Background Pulse Effect -->
+            <div
+                class="absolute top-0 right-0 w-32 h-32 bg-red-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-pulse">
+            </div>
+
+            <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="text-center md:text-left">
+                    <h2
+                        class="text-2xl font-bold text-gray-900 flex items-center justify-center md:justify-start gap-3">
+                        <span class="relative flex h-3 w-3">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
+                        </span>
+                        GROS PROBLÈME ?
+                    </h2>
+                    <p class="text-red-500 font-medium mt-1">Intervention prioritaire en < 30 min</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 w-full md:w-auto">
+                    <!-- Bouton Fuite -->
+                    <button onclick="triggerEmergency('Fuite d\'eau', 'plomberie')"
+                        class="group flex items-center gap-3 bg-red-50 hover:bg-red-600 border border-red-100 px-5 py-4 rounded-xl transition-all duration-300">
+                        <div class="bg-white p-2 rounded-lg text-red-500 group-hover:text-red-600 transition-colors">
+                            <i data-lucide="droplet" class="w-5 h-5"></i>
+                        </div>
+                        <div class="text-left">
+                            <span class="block text-sm font-bold text-gray-800 group-hover:text-white">Fuite
+                                d'eau</span>
+                            <span class="block text-xs text-red-400 group-hover:text-red-100">Urgence</span>
+                        </div>
+                    </button>
+
+                    <!-- Bouton Panne Elec -->
+                    <button onclick="triggerEmergency('Panne Électrique', 'electricite')"
+                        class="group flex items-center gap-3 bg-red-50 hover:bg-red-600 border border-red-100 px-5 py-4 rounded-xl transition-all duration-300">
+                        <div class="bg-white p-2 rounded-lg text-red-500 group-hover:text-red-600 transition-colors">
+                            <i data-lucide="zap-off" class="w-5 h-5"></i>
+                        </div>
+                        <div class="text-left">
+                            <span class="block text-sm font-bold text-gray-800 group-hover:text-white">Panne Élec</span>
+                            <span class="block text-xs text-red-400 group-hover:text-red-100">Coupure</span>
+                        </div>
+                    </button>
+
+                    <!-- Bouton Porte -->
+                    <button onclick="triggerEmergency('Porte Bloquée', 'serrurerie')"
+                        class="group flex items-center gap-3 bg-red-50 hover:bg-red-600 border border-red-100 px-5 py-4 rounded-xl transition-all duration-300">
+                        <div class="bg-white p-2 rounded-lg text-red-500 group-hover:text-red-600 transition-colors">
+                            <i data-lucide="lock" class="w-5 h-5"></i>
+                        </div>
+                        <div class="text-left">
+                            <span class="block text-sm font-bold text-gray-800 group-hover:text-white">Porte
+                                Bloquée</span>
+                            <span class="block text-xs text-red-400 group-hover:text-red-100">Serrure</span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Steps -->
+    <div class="py-24 bg-slate-50/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary mb-4">Comment ça marche ?</h2>
+                <p class="text-slate-500 text-lg">C'est simple, rapide et sécurisé</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div
+                    class="bg-white p-8 rounded-card shadow-soft hover:shadow-lg transition-all duration-300 group hover:-translate-y-1">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="search" class="w-8 h-8"></i>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="text-xl font-display font-bold text-secondary mb-3">1. Cherchez</h3>
+                        <p class="text-slate-500 leading-relaxed">Trouvez l'artisan idéal grâce aux avis vérifiés et aux
+                            profils détaillés.</p>
+                    </div>
+                </div>
+                <div
+                    class="bg-white p-8 rounded-card shadow-soft hover:shadow-lg transition-all duration-300 group hover:-translate-y-1">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="calendar" class="w-8 h-8"></i>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="text-xl font-display font-bold text-secondary mb-3">2. Réservez</h3>
+                        <p class="text-slate-500 leading-relaxed">Choisissez le créneau qui vous convient et réservez
+                            instantanément.</p>
+                    </div>
+                </div>
+                <div
+                    class="bg-white p-8 rounded-card shadow-soft hover:shadow-lg transition-all duration-300 group hover:-translate-y-1">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="check-circle" class="w-8 h-8"></i>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="text-xl font-display font-bold text-secondary mb-3">3. Validez</h3>
+                        <p class="text-slate-500 leading-relaxed">Payez en toute sécurité après la réalisation de la
+                            prestation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <div class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary mb-2">Nos Catégories</h2>
+                    <p class="text-slate-500">Les services les plus demandés par nos clients</p>
+                </div>
+                <a href="services.html"
+                    class="inline-flex items-center gap-2 text-primary font-bold hover:text-blue-700 transition group">
+                    Voir tout
+                    <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Service Card -->
+                <a href="artisans.html" class="block group">
+                    <div
+                        class="bg-white rounded-card p-8 text-center border border-slate-100 shadow-soft hover:shadow-glow-primary hover:border-primary/30 transition-all duration-300 h-full flex flex-col items-center justify-center gap-4 group-hover:-translate-y-1">
+                        <div
+                            class="p-4 bg-blue-50 rounded-full text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                            <i data-lucide="droplet" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <h3
+                                class="font-display font-bold text-lg text-secondary group-hover:text-primary transition-colors">
+                                Plomberie</h3>
+                            <p class="text-sm text-slate-400 mt-1">Fuites, débouchage...</p>
+                        </div>
+                    </div>
+                </a>
+                <!-- Service Card -->
+                <a href="artisans.html" class="block group">
+                    <div
+                        class="bg-white rounded-card p-8 text-center border border-slate-100 shadow-soft hover:shadow-glow-primary hover:border-primary/30 transition-all duration-300 h-full flex flex-col items-center justify-center gap-4 group-hover:-translate-y-1">
+                        <div
+                            class="p-4 bg-blue-50 rounded-full text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                            <i data-lucide="zap" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <h3
+                                class="font-display font-bold text-lg text-secondary group-hover:text-primary transition-colors">
+                                Électricité</h3>
+                            <p class="text-sm text-slate-400 mt-1">Pannes, installations...</p>
+                        </div>
+                    </div>
+                </a>
+                <!-- Service Card -->
+                <a href="artisans.html" class="block group">
+                    <div
+                        class="bg-white rounded-card p-8 text-center border border-slate-100 shadow-soft hover:shadow-glow-primary hover:border-primary/30 transition-all duration-300 h-full flex flex-col items-center justify-center gap-4 group-hover:-translate-y-1">
+                        <div
+                            class="p-4 bg-blue-50 rounded-full text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                            <i data-lucide="paint-bucket" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <h3
+                                class="font-display font-bold text-lg text-secondary group-hover:text-primary transition-colors">
+                                Peinture</h3>
+                            <p class="text-sm text-slate-400 mt-1">Murs, plafonds...</p>
+                        </div>
+                    </div>
+                </a>
+                <!-- Service Card -->
+                <a href="artisans.html" class="block group">
+                    <div
+                        class="bg-white rounded-card p-8 text-center border border-slate-100 shadow-soft hover:shadow-glow-primary hover:border-primary/30 transition-all duration-300 h-full flex flex-col items-center justify-center gap-4 group-hover:-translate-y-1">
+                        <div
+                            class="p-4 bg-blue-50 rounded-full text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+                            <i data-lucide="hammer" class="w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <h3
+                                class="font-display font-bold text-lg text-secondary group-hover:text-primary transition-colors">
+                                Bricolage</h3>
+                            <p class="text-sm text-slate-400 mt-1">Montage, réparation...</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="bg-primary py-20 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 pattern-dots"></div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-white/10 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-secondary/20 rounded-full blur-3xl"></div>
+
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+            <h2 class="text-4xl font-display font-bold mb-6 text-white leading-tight">Vous êtes un professionnel ?</h2>
+            <p class="text-blue-100 mb-10 text-xl font-light max-w-2xl mx-auto">Rejoignez notre réseau de plus de 500
+                artisans qualifiés et développez votre clientèle dès aujourd'hui.</p>
+            <a href="signup.html?role=pro"
+                class="inline-flex items-center gap-2 bg-white text-primary px-8 py-4 rounded-2xl font-bold hover:bg-slate-50 transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 text-lg">
+                Devenir Partenaire
+                <i data-lucide="arrow-right" class="w-5 h-5"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-slate-300 py-16">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-1">
+                <a href="index.html" class="inline-flex items-center gap-2 mb-6 group">
+                    <img src="logo-promaallem.png" alt="ProMaallem"
+                        class="h-8 w-auto brightness-0 invert opacity-90 group-hover:opacity-100 transition">
+                    <span class="font-display font-bold text-xl text-white tracking-tight">ProMaallem</span>
+                </a>
+                <p class="text-sm leading-relaxed text-slate-400 mb-6">La plateforme de référence pour tous vos travaux
+                    à domicile au Maroc. Qualité, confiance et rapidité.</p>
+                <div class="flex items-center gap-4">
+                    <a href="https://facebook.com/ProMaallem"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10">
+                        <i data-lucide="facebook" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://instagram.com/promaallem"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10">
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                    </a>
+                    <a href="https://linkedin.com/company/promaallem"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Liens Utiles</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="about.html" class="hover:text-primary transition-colors flex items-center gap-2"><i
+                                data-lucide="chevron-right" class="w-3 h-3"></i> Qui sommes-nous</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors flex items-center gap-2"><i
+                                data-lucide="chevron-right" class="w-3 h-3"></i> Comment ça marche</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors flex items-center gap-2"><i
+                                data-lucide="chevron-right" class="w-3 h-3"></i> Tarifs</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Légal</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#" class="hover:text-primary transition-colors">Conditions Générales</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors">Politique de confidentialité</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors">Mentions Légales</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Contact</h4>
+                <ul class="space-y-4 text-sm">
+                    <li class="flex items-start gap-3">
+                        <div class="mt-1 bg-primary/10 p-1.5 rounded-lg text-primary">
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                        </div>
+                        <span class="text-slate-400">contact@promaallem.ma</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div class="mt-1 bg-primary/10 p-1.5 rounded-lg text-primary">
+                            <i data-lucide="phone" class="w-4 h-4"></i>
+                        </div>
+                        <span class="text-slate-400">+212 5 22 00 00 00</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <div class="mt-1 bg-primary/10 p-1.5 rounded-lg text-primary">
+                            <i data-lucide="map-pin" class="w-4 h-4"></i>
+                        </div>
+                        <span class="text-slate-400">Casablanca, Maroc</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+            <p>&copy; 2026 ProMaallem. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- AI Assistant Script -->
+    <script src="js/chipp-chatbot.js"></script>
+    <script src="js/smart-search.js"></script>
+    <script>
+        lucide.createIcons();
+
+        function triggerEmergency(issue, category) {
+            const searchInput = document.querySelector('input[name="q"]');
+
+            // Visual Feedback
+            searchInput.value = `URGENCE : ${issue}`;
+            searchInput.classList.add('ring-4', 'ring-red-500', 'bg-red-50');
+
+            // Show Loading Banner (Simulation)
+            const banner = document.createElement('div');
+            banner.className = 'fixed top-0 left-0 w-full bg-red-600 text-white text-center py-3 z-[60] font-bold shadow-lg transform translate-y-[-100%] transition-transform duration-300';
+            banner.innerHTML = `
+                <div class="flex items-center justify-center gap-2">
+                    <span class="animate-spin">⌛</span>
+                    Recherche du Maallem le plus proche disponible immédiatement...
+                </div>
+            `;
+            document.body.appendChild(banner);
+
+            // Animate Banner In
+            setTimeout(() => {
+                banner.classList.remove('translate-y-[-100%]');
+            }, 10);
+
+            // Redirect after 1.5s
+            setTimeout(() => {
+                window.location.href = `artisans.html?q=${encodeURIComponent(issue)}&urgency=true&category=${category}`;
+            }, 1500);
+        }
+    </script>
+</body>
+
+</html>

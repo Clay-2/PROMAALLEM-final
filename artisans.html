@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Artisans | ProMaallem</title>
+
+    <!-- Design System Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Config -->
+    <script src="js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-background text-slate-800 font-sans antialiased selection:bg-primary selection:text-white">
+
+    <!-- Glassmorphism Navbar -->
+    <nav class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="index.html"
+                    class="flex-shrink-0 flex items-center gap-2 cursor-pointer hover:opacity-80 transition">
+                    <img src="logo-promaallem.png" alt="ProMaallem" class="h-10 w-auto">
+                    <span class="font-display font-bold text-xl text-secondary tracking-tight">ProMaallem</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html"
+                        class="text-sm font-medium text-slate-500 hover:text-primary transition">Accueil</a>
+                    <a href="services.html"
+                        class="text-sm font-medium text-slate-500 hover:text-primary transition">Services</a>
+                    <a href="artisans.html"
+                        class="text-sm font-semibold text-secondary hover:text-primary transition">Nos
+                        Experts</a>
+                    <a href="about.html" class="text-sm font-medium text-slate-500 hover:text-primary transition">À
+                        propos</a>
+                </div>
+
+                <!-- Actions -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="login.html"
+                        class="text-sm font-bold text-secondary hover:text-primary transition">Connexion</a>
+                    <a href="signup.html"
+                        class="bg-primary text-white text-sm font-bold px-6 py-3 rounded-full shadow-lg shadow-blue-500/30 hover:shadow-blue-500/50 hover:-translate-y-0.5 transition-all duration-300">
+                        S'inscrire
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-secondary hover:bg-slate-50 p-2 rounded-full transition">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Spacer for fixed Nav -->
+    <div class="h-20"></div>
+
+    <!-- Page Header (Unified Design) -->
+    <header class="relative overflow-hidden pt-12 pb-20 text-center">
+        <!-- Background Decor -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 hero-pattern opacity-[0.4]"></div>
+            <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-blue-50/50 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-6">
+            <h1 class="font-display font-extrabold text-4xl md:text-5xl text-secondary mb-6 tracking-tight"><span
+                    data-i18n="nav-artisans">Nos Artisans</span></h1>
+            <p class="text-lg text-slate-500 max-w-2xl mx-auto mb-10 leading-relaxed">Trouvez le meilleur expert vérifié
+                près de chez vous.</p>
+
+            <!-- Search / Filter Component (Premium) -->
+            <div
+                class="mt-8 bg-white p-2 rounded-[2rem] shadow-premium flex flex-col md:flex-row gap-2 border border-slate-100">
+                <div class="flex-1 relative group">
+                    <div
+                        class="absolute left-6 top-1/2 -translate-y-1/2 text-slate-400 group-hover:text-primary transition-colors delay-75">
+                        <i data-lucide="map-pin" class="w-5 h-5"></i>
+                    </div>
+                    <select id="filter-city"
+                        class="w-full h-14 pl-14 pr-4 bg-transparent rounded-[1.5rem] text-slate-700 outline-none focus:bg-slate-50 transition-colors font-medium cursor-pointer border-none ring-0 appearance-none">
+                        <option value="">Toutes les villes</option>
+                        <option value="Casablanca">Casablanca</option>
+                        <option value="Rabat">Rabat</option>
+                        <option value="Marrakech">Marrakech</option>
+                        <option value="Tanger">Tanger</option>
+                        <option value="Fès">Fès</option>
+                        <option value="Agadir">Agadir</option>
+                    </select>
+                </div>
+                <div class="w-px bg-slate-100 hidden md:block my-3"></div>
+                <div class="flex-1 relative group">
+                    <div
+                        class="absolute left-6 top-1/2 -translate-y-1/2 text-slate-400 group-hover:text-primary transition-colors delay-75">
+                        <i data-lucide="wrench" class="w-5 h-5"></i>
+                    </div>
+                    <select id="filter-specialty"
+                        class="w-full h-14 pl-14 pr-4 bg-transparent rounded-[1.5rem] text-slate-700 outline-none focus:bg-slate-50 transition-colors font-medium cursor-pointer border-none ring-0 appearance-none">
+                        <option value="">Toutes les spécialités</option>
+                        <option value="Plomberie">Plomberie</option>
+                        <option value="Électricité">Électricité</option>
+                        <option value="Climatisation">Climatisation</option>
+                        <option value="Serrurerie">Serrurerie</option>
+                        <option value="Peinture">Peinture</option>
+                        <option value="Bricolage">Bricolage</option>
+                    </select>
+                </div>
+                <button id="search-btn"
+                    class="bg-secondary hover:bg-primary text-white px-8 h-14 rounded-[1.5rem] font-bold transition-all duration-300 shadow-lg flex items-center justify-center gap-2 transform active:scale-95">
+                    <i data-lucide="search" class="w-5 h-5"></i>
+                    <span class="hidden md:inline">Rechercher</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Artisans Grid -->
+    <section class="max-w-7xl mx-auto px-6 pb-24">
+        <div id="artisans-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <!-- Cards injected by JS -->
+        </div>
+
+        <div id="no-results" class="hidden text-center py-20">
+            <div class="w-20 h-20 bg-slate-50 rounded-full flex items-center justify-center mx-auto mb-6">
+                <i data-lucide="user-x" class="w-10 h-10 text-slate-300"></i>
+            </div>
+            <h3 class="text-xl font-bold text-secondary mb-2">Aucun artisan trouvé</h3>
+            <p class="text-slate-400">Essayez de modifier vos filtres pour voir plus de résultats.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-slate-300 py-16">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-1">
+                <a href="index.html" class="inline-flex items-center gap-2 mb-6 group">
+                    <img src="logo-promaallem.png" alt="ProMaallem"
+                        class="h-8 w-auto brightness-0 invert opacity-90 group-hover:opacity-100 transition">
+                    <span class="font-display font-bold text-xl text-white tracking-tight">ProMaallem</span>
+                </a>
+                <p class="text-sm leading-relaxed text-slate-400 mb-6">La plateforme de référence pour tous vos travaux
+                    à domicile au Maroc. Qualité, confiance et rapidité.</p>
+                <div class="flex items-center gap-4">
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="linkedin" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Liens Utiles</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="about.html" class="hover:text-primary transition-colors flex items-center gap-2">Qui
+                            sommes-nous</a></li>
+                    <li><a href="services.html"
+                            class="hover:text-primary transition-colors flex items-center gap-2">Services</a></li>
+                    <li><a href="artisans.html" class="hover:text-primary transition-colors flex items-center gap-2">Nos
+                            Experts</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Légal</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#" class="hover:text-primary transition-colors">Conditions Générales</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors">Politique de confidentialité</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Contact</h4>
+                <ul class="space-y-4 text-sm">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="mail" class="w-4 h-4 mt-1 text-primary"></i>
+                        <span class="text-slate-400">contact@promaallem.ma</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="phone" class="w-4 h-4 mt-1 text-primary"></i>
+                        <span class="text-slate-400">+212 5 22 00 00 00</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+            <p>&copy; 2026 ProMaallem. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/maallems_data.js"></script>
+    <script src="js/i18n.js"></script>
+    <script>
+        lucide.createIcons();
+
+        // DOM Elements
+        const grid = document.getElementById('artisans-grid');
+        const noResults = document.getElementById('no-results');
+        const cityFilter = document.getElementById('filter-city');
+        const specialtyFilter = document.getElementById('filter-specialty');
+        const searchBtn = document.getElementById('search-btn');
+
+        // Render Function
+        function renderMaallems(city = '', specialty = '') {
+            grid.innerHTML = '';
+
+            const filtered = maallems.filter(m => {
+                const matchCity = city === '' || m.city === city;
+                const matchSpecialty = specialty === '' || m.trade.toLowerCase() === specialty.toLowerCase();
+                return matchCity && matchSpecialty;
+            });
+
+            if (filtered.length === 0) {
+                noResults.classList.remove('hidden');
+            } else {
+                noResults.classList.add('hidden');
+
+                filtered.forEach(m => {
+                    const el = document.createElement('div');
+                    // Unified Card Design (card-premium)
+                    el.className = 'bg-white rounded-[1.5rem] p-6 shadow-soft hover:shadow-premium transition-all duration-300 border border-slate-100 flex flex-col items-center text-center group h-full hover:-translate-y-1';
+
+                    // Status Badge Logic
+                    const isAvail = m.is_available_now;
+                    const statusClass = isAvail ? 'bg-green-50 text-green-600 ring-1 ring-green-100' : 'bg-orange-50 text-orange-600 ring-1 ring-orange-100';
+                    const statusKey = isAvail ? 'status-available' : 'status-busy';
+                    const statusText = window.t ? window.t(statusKey) : (isAvail ? 'DISPONIBLE' : 'EN INTERVENTION');
+                    const statusIcon = isAvail ? 'check-circle-2' : 'clock';
+
+                    // Name & Trade Localization
+                    const lang = window.currentLang ? window.currentLang() : 'fr';
+                    const displayName = (lang === 'ar' && m.name_ar) ? m.name_ar : m.name;
+
+                    // Capitalize trade for display
+                    const displayTrade = m.trade.charAt(0).toUpperCase() + m.trade.slice(1);
+
+                    el.innerHTML = `
+                        <div class="relative mb-4">
+                            <a href="artisan-profile.html?id=${m.id}" class="block">
+                                <img src="${m.photo_url}" class="w-24 h-24 rounded-full object-cover border-4 border-slate-50 shadow-md group-hover:scale-105 transition-transform duration-300 mx-auto">
+                            </a>
+                            ${m.is_certified ? `
+                            <div class="absolute bottom-0 right-1/2 translate-x-10 bg-primary text-white p-1.5 rounded-full border-4 border-white shadow-sm" title="Vérifié">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            </div>` : ''}
+                        </div>
+                        
+                        <div class="inline-flex items-center gap-1.5 ${statusClass} px-3 py-1 rounded-full text-[10px] font-bold tracking-wide mb-3">
+                            <i data-lucide="${statusIcon}" class="w-3 h-3"></i> ${statusText.toUpperCase()}
+                        </div>
+
+                        <h3 class="text-lg font-display font-bold text-secondary mb-1">
+                            <a href="artisan-profile.html?id=${m.id}" class="hover:text-primary transition-colors">${displayName}</a>
+                        </h3>
+                        <p class="text-sm text-slate-500 font-medium mb-5">${displayTrade} • ${m.city}</p>
+
+                        <div class="flex items-center justify-center gap-4 w-full mb-6 text-sm py-3 border-y border-slate-50">
+                            <div class="flex flex-col">
+                                <span class="font-bold text-slate-800">${m.rating}</span>
+                                <div class="flex text-yellow-400 text-[10px] gap-0.5">
+                                    <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                                    <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                                    <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                                    <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                                    <i data-lucide="star-half" class="w-3 h-3 fill-current"></i>
+                                </div>
+                            </div>
+                            <div class="w-px h-8 bg-slate-100"></div>
+                            <div class="flex flex-col">
+                                <span class="font-bold text-slate-800">${m.interventions_count}</span>
+                                <span class="text-xs text-slate-400">Missions</span>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-2 w-full mt-auto">
+                            <a href="artisan-profile.html?id=${m.id}" class="flex-1 bg-white border border-slate-200 text-slate-600 py-2.5 rounded-full font-bold text-sm hover:border-primary hover:text-primary transition-colors">
+                                Profil
+                            </a>
+                            <a href="booking.html?artisan_id=${m.id}" class="flex-1 bg-primary text-white py-2.5 rounded-full font-bold text-sm hover:bg-blue-600 hover:shadow-lg transition-all flex items-center justify-center gap-2">
+                                Réserver
+                            </a>
+                        </div>
+                    `;
+                    grid.appendChild(el);
+                });
+                lucide.createIcons();
+            }
+        }
+
+        // Parse URL Params
+        const urlParams = new URLSearchParams(window.location.search);
+        const urlCategory = urlParams.get('category') || '';
+        const urlUrgency = urlParams.get('urgency') === 'true';
+
+        // Set Filter Values
+        if (urlCategory) specialtyFilter.value = urlCategory.charAt(0).toUpperCase() + urlCategory.slice(1);
+
+        // Init
+        renderMaallems(cityFilter.value, specialtyFilter.value);
+
+        // Show Urgency Banner
+        if (urlUrgency) {
+            const urgencyBanner = document.createElement('div');
+            urgencyBanner.className = 'w-full max-w-4xl mx-auto bg-red-50 border border-red-100 text-red-600 text-center py-3 font-bold px-4 mb-8 rounded-xl animate-pulse flex items-center justify-center gap-2';
+            urgencyBanner.innerHTML = `
+                <i data-lucide="siren" class="w-5 h-5"></i>
+                MODE URGENCE : Affichage des artisans disponibles immédiatement
+            `;
+            // Insert after Header
+            grid.parentElement.insertBefore(urgencyBanner, grid);
+        }
+
+        // Events logic (Simplified)
+        searchBtn.addEventListener('click', () => {
+            renderMaallems(cityFilter.value, specialtyFilter.value);
+        });
+
+        const observer = new MutationObserver(() => {
+            renderMaallems(cityFilter.value, specialtyFilter.value);
+        });
+        observer.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+
+        cityFilter.addEventListener('change', () => renderMaallems(cityFilter.value, specialtyFilter.value));
+        specialtyFilter.addEventListener('change', () => renderMaallems(cityFilter.value, specialtyFilter.value));
+
+        // Mobile Menu logic (placeholder since hidden in CSS for now)
+    </script>
+    <!-- AI Chatbot Integration -->
+    <script src="js/chipp-chatbot.js"></script>
+</body>
+
+</html>

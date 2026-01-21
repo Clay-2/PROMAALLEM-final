@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ce que disent nos clients | ProMaallem</title>
+
+    <!-- Design System Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Config -->
+    <script src="js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="font-sans text-slate-800 bg-background selection:bg-primary selection:text-white">
+
+    <!-- Navbar Reused from Index (Simplified) -->
+    <nav class="glass-nav fixed w-full z-50 top-0 transition-all duration-300 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Logo -->
+            <a href="index.html" class="flex items-center gap-2 group">
+                <img src="logo-promaallem.png" alt="ProMaallem"
+                    class="h-10 w-auto group-hover:scale-105 transition-transform duration-300">
+                <span class="font-display font-bold text-xl text-secondary tracking-tight">ProMaallem</span>
+            </a>
+
+            <a href="index.html#booking"
+                class="btn-primary px-6 py-2.5 rounded-full text-sm font-bold shadow-lg shadow-blue-500/30 hover:shadow-blue-500/40 transition-all">
+                Réserver
+            </a>
+        </div>
+    </nav>
+
+
+    <section id="avis" class="py-32 bg-slate-50 relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 hero-pattern opacity-[0.4] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-16 gap-6">
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl md:text-5xl font-display font-bold text-secondary mb-4 tracking-tight">Ce que
+                        disent nos clients</h2>
+                    <p class="text-slate-500 font-medium text-lg">Plus de 1 000 interventions réussies chaque mois au
+                        Maroc.</p>
+                </div>
+                <div
+                    class="flex items-center gap-3 bg-white px-6 py-3 rounded-full shadow-soft border border-slate-100 animate-fade-in-up">
+                    <span class="text-2xl font-bold text-primary font-display">4.9/5</span>
+                    <div class="flex text-yellow-400">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Review Card 1 -->
+                <div
+                    class="bg-white p-8 rounded-[2rem] shadow-premium border border-slate-100 flex flex-col h-full hover:translate-y-[-5px] transition-transform duration-300">
+                    <div class="flex gap-1 text-yellow-400 mb-6">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-600 italic mb-8 flex-1 leading-relaxed font-medium">"Service impeccable pour
+                        une fuite d'eau urgente un dimanche à Casablanca. Le Maallem est arrivé en 30 minutes, prix
+                        annoncé respecté. Je recommande !"</p>
+                    <div class="flex items-center gap-4 border-t border-slate-100 pt-6">
+                        <div
+                            class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center font-bold text-primary font-display border border-blue-100">
+                            KA</div>
+                        <div>
+                            <h4 class="font-bold text-secondary text-sm">Karim A.</h4>
+                            <p class="text-xs text-slate-400 font-medium uppercase tracking-wide">Casablanca • Plomberie
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review Card 2 -->
+                <div
+                    class="bg-white p-8 rounded-[2rem] shadow-premium border border-slate-100 flex flex-col h-full hover:translate-y-[-5px] transition-transform duration-300 delay-100">
+                    <div class="flex gap-1 text-yellow-400 mb-6">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-600 italic mb-8 flex-1 leading-relaxed font-medium">"Enfin une plateforme
+                        sérieuse. J'ai fait refaire toute la peinture de mon salon. Travail propre, artisan poli et
+                        surtout ponctuel."</p>
+                    <div class="flex items-center gap-4 border-t border-slate-100 pt-6">
+                        <div
+                            class="w-12 h-12 bg-purple-50 rounded-full flex items-center justify-center font-bold text-purple-600 font-display border border-purple-100">
+                            SB</div>
+                        <div>
+                            <h4 class="font-bold text-secondary text-sm">Sanaa B.</h4>
+                            <p class="text-xs text-slate-400 font-medium uppercase tracking-wide">Rabat • Peinture</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review Card 3 -->
+                <div
+                    class="bg-white p-8 rounded-[2rem] shadow-premium border border-slate-100 flex flex-col h-full hover:translate-y-[-5px] transition-transform duration-300 delay-200">
+                    <div class="flex gap-1 text-yellow-400 mb-6">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-600 italic mb-8 flex-1 leading-relaxed font-medium">"Installation de
+                        climatisation parfaite. Le certificat de garantie digital m'a été envoyé par SMS immédiatement
+                        après le paiement. Très pro."</p>
+                    <div class="flex items-center gap-4 border-t border-slate-100 pt-6">
+                        <div
+                            class="w-12 h-12 bg-emerald-50 rounded-full flex items-center justify-center font-bold text-emerald-600 font-display border border-emerald-100">
+                            YM</div>
+                        <div>
+                            <h4 class="font-bold text-secondary text-sm">Yassine M.</h4>
+                            <p class="text-xs text-slate-400 font-medium uppercase tracking-wide">Casablanca •
+                                Climatisation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal (Hidden by Default, kept for structure if needed) -->
+    <div id="booking-modal" class="fixed inset-0 z-[100] hidden">
+        <div class="absolute inset-0 bg-secondary/60 backdrop-blur-sm opacity-0 transition-opacity duration-300"
+            id="modal-backdrop"></div>
+
+        <div class="absolute bottom-0 md:bottom-auto md:top-1/2 md:left-1/2 md:-translate-x-1/2 md:-translate-y-1/2 w-full md:max-w-lg bg-white rounded-t-[2.5rem] md:rounded-[2.5rem] shadow-2xl overflow-hidden transform translate-y-full md:scale-95 transition-transform duration-300"
+            id="modal-container">
+            <button id="close-modal"
+                class="absolute top-6 right-6 w-10 h-10 bg-slate-50 rounded-full flex items-center justify-center text-slate-400 hover:text-primary hover:bg-slate-100 transition-colors z-10 md:top-8 md:right-8">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="p-8 md:p-10">
+                <div class="mb-8">
+                    <h3 class="text-2xl font-display font-bold text-secondary mb-2">Réserver votre Maallem</h3>
+                    <p class="text-slate-500 font-medium text-sm">Obtenez une intervention rapide en quelques clics.</p>
+                </div>
+
+                <form id="booking-form" class="space-y-5">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5">Quel
+                            service ?</label>
+                        <select
+                            class="w-full bg-slate-50 border-none rounded-xl px-4 py-4 text-sm font-medium focus:ring-2 focus:ring-primary/20 text-slate-700 transition-all appearance-none cursor-pointer hover:bg-slate-100">
+                            <option value="">Sélectionnez un service</option>
+                            <option value="plomberie">Plomberie (Fuite, Robinet...)</option>
+                            <option value="electricite">Électricité (Panne, Tableau...)</option>
+                            <option value="clim">Climatisation (Recharge, Nettoyage...)</option>
+                            <option value="peinture">Peinture & Rénovation</option>
+                            <option value="serrurerie">Serrurerie & Portes</option>
+                        </select>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label
+                                class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5">Ville</label>
+                            <select
+                                class="w-full bg-slate-50 border-none rounded-xl px-4 py-4 text-sm font-medium focus:ring-2 focus:ring-primary/20 text-slate-700 transition-all">
+                                <option>Casablanca</option>
+                                <option>Rabat</option>
+                                <option>Mohammedia</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label
+                                class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5">Téléphone</label>
+                            <input type="tel" placeholder="06..."
+                                class="w-full bg-slate-50 border-none rounded-xl px-4 py-4 text-sm font-medium focus:ring-2 focus:ring-primary/20 text-slate-700 transition-all placeholder:text-slate-400">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label
+                            class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5">Urgence</label>
+                        <div class="grid grid-cols-2 gap-3">
+                            <label class="cursor-pointer group">
+                                <input type="radio" name="urgency" class="hidden peer" checked>
+                                <div
+                                    class="bg-slate-50 p-3 rounded-xl text-center text-sm font-bold text-slate-400 peer-checked:bg-urgence peer-checked:text-white transition-all italic flex items-center justify-center gap-2 border border-transparent peer-checked:shadow-lg peer-checked:shadow-red-500/30 group-hover:bg-slate-100">
+                                    ASAP <i data-lucide="zap" class="w-4 h-4"></i>
+                                </div>
+                            </label>
+                            <label class="cursor-pointer group">
+                                <input type="radio" name="urgency" class="hidden peer">
+                                <div
+                                    class="bg-slate-50 p-3 rounded-xl text-center text-sm font-bold text-slate-400 peer-checked:bg-primary peer-checked:text-white transition-all flex items-center justify-center gap-2 border border-transparent peer-checked:shadow-lg peer-checked:shadow-blue-500/30 group-hover:bg-slate-100">
+                                    Planifié <i data-lucide="calendar" class="w-4 h-4"></i>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="bg-orange-50 p-4 rounded-xl border border-orange-100 flex items-start gap-3">
+                        <i data-lucide="info" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                        <p class="text-[11px] text-orange-800 leading-relaxed font-medium">
+                            <strong>Estimation :</strong> Le prix final sera confirmé après diagnostic gratuit sur
+                            place. Nos tarifs sont fixes et réglementés.
+                        </p>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full btn-primary bg-primary text-white py-5 rounded-[1.2rem] font-bold text-lg hover:shadow-xl hover:shadow-blue-500/30 transition-all transform active:scale-[0.98] flex items-center justify-center gap-2">
+                        Confirmer ma demande
+                        <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+        // Modal logic included if reused, otherwise just passive page.
+    </script>
+</body>
+
+</html>

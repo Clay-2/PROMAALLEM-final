@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qui Sommes-Nous | ProMaallem</title>
+
+    <!-- Design System Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Config -->
+    <script src="js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-background text-slate-800 font-sans antialiased selection:bg-primary selection:text-white">
+
+    <!-- Glassmorphism Navbar (Identical to index.html) -->
+    <nav class="fixed top-0 w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="index.html"
+                    class="flex-shrink-0 flex items-center gap-2 cursor-pointer hover:opacity-80 transition">
+                    <img src="logo-promaallem.png" alt="ProMaallem" class="h-10 w-auto">
+                    <span class="font-display font-bold text-xl text-secondary tracking-tight">ProMaallem</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html"
+                        class="text-sm font-medium text-slate-500 hover:text-primary transition">Accueil</a>
+                    <a href="services.html"
+                        class="text-sm font-medium text-slate-500 hover:text-primary transition">Services</a>
+                    <a href="artisans.html" class="text-sm font-medium text-slate-500 hover:text-primary transition">Nos
+                        Experts</a>
+                    <a href="about.html" class="text-sm font-bold text-secondary hover:text-primary transition">À
+                        propos</a>
+                </div>
+
+                <!-- Actions -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="login.html"
+                        class="text-sm font-bold text-secondary hover:text-primary transition">Connexion</a>
+                    <a href="signup.html"
+                        class="bg-primary text-white text-sm font-bold px-6 py-3 rounded-full shadow-lg shadow-blue-500/30 hover:shadow-blue-500/50 hover:-translate-y-0.5 transition-all duration-300">
+                        S'inscrire
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-secondary hover:bg-slate-50 p-2 rounded-full transition">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Spacer for fixed Nav -->
+    <div class="h-20"></div>
+
+    <!-- Hero Section: La Mission -->
+    <section class="relative pt-20 pb-20 overflow-hidden text-center">
+        <!-- Background Decor -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 hero-pattern opacity-[0.4]"></div>
+            <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-blue-50/50 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-6">
+            <span
+                class="inline-block px-4 py-1.5 rounded-full bg-blue-50 text-primary text-xs font-bold tracking-wide mb-8 uppercase animate-fade-in-up">
+                Notre Raison d'être
+            </span>
+            <h1
+                class="font-display font-extrabold text-5xl md:text-6xl text-secondary mb-8 leading-tight tracking-tight">
+                Simplifier le quotidien des <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">foyers
+                    marocains</span>.
+            </h1>
+            <p class="text-xl text-slate-500 leading-relaxed max-w-2xl mx-auto">
+                ProMaallem est né d'un constat simple : trouver un artisan fiable au Maroc ne devrait pas être un
+                parcours du combattant. Nous réinventons le service à domicile avec confiance et simplicité.
+            </p>
+        </div>
+    </section>
+
+    <!-- Les 3 Piliers de Confiance -->
+    <section class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-display font-bold text-secondary mb-4">Nos Engagements</h2>
+                <div class="w-20 h-1.5 bg-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pilier 1 -->
+                <div
+                    class="bg-white p-10 rounded-[2rem] shadow-premium hover:-translate-y-2 transition duration-300 border border-slate-50 group">
+                    <div
+                        class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition duration-300">
+                        <i data-lucide="shield-check" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-display font-bold text-secondary mb-4">Artisans Vérifiés</h3>
+                    <p class="text-slate-500 leading-relaxed">
+                        Chaque Maallem passe par un processus de sélection rigoureux : vérification d'identité, test de
+                        compétences et contrôle des références.
+                    </p>
+                </div>
+
+                <!-- Pilier 2 -->
+                <div
+                    class="bg-white p-10 rounded-[2rem] shadow-premium hover:-translate-y-2 transition duration-300 border border-slate-50 group">
+                    <div
+                        class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition duration-300">
+                        <i data-lucide="tag" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-display font-bold text-secondary mb-4">Transparence Totale</h3>
+                    <p class="text-slate-500 leading-relaxed">
+                        Fini les surprises. Nos prix sont clairs, fixes et communiqués avant chaque intervention. Vous
+                        payez exactement ce qui a été convenu.
+                    </p>
+                </div>
+
+                <!-- Pilier 3 -->
+                <div
+                    class="bg-white p-10 rounded-[2rem] shadow-premium hover:-translate-y-2 transition duration-300 border border-slate-50 group">
+                    <div
+                        class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition duration-300">
+                        <i data-lucide="heart-handshake" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-display font-bold text-secondary mb-4">Garantie Satisfaction</h3>
+                    <p class="text-slate-500 leading-relaxed">
+                        Votre satisfaction est notre priorité absolue. Si une prestation ne répond pas à nos standards,
+                        nous nous engageons à rectifier la situation.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- L'Équipe (Founders) -->
+    <section class="py-24 relative overflow-hidden bg-slate-50/50">
+        <!-- Decorative element -->
+        <div
+            class="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+                <div>
+                    <span class="text-primary font-bold tracking-wider uppercase text-xs mb-4 block">L'Esprit
+                        ProMaallem</span>
+                    <h2
+                        class="text-4xl md:text-5xl font-display font-bold text-secondary mb-8 leading-[1.2] tracking-tight">
+                        Derrière la plateforme,<br>une
+                        équipe passionnée.</h2>
+                    <p class="text-lg text-slate-500 mb-8 leading-relaxed">
+                        Nous sommes Oussama, Meryem et Hiba. Trois entrepreneurs marocains unis par une vision commune :
+                        moderniser le secteur des services tout en valorisant le savoir-faire de nos artisans locaux.
+                    </p>
+                    <p class="text-lg text-slate-500 mb-10 leading-relaxed">
+                        ProMaallem n'est pas juste une application, c'est le pont de confiance que nous avons bâti pour
+                        relier chaque foyer à l'expert dont il a besoin.
+                    </p>
+
+                    <a href="signup.html?role=pro"
+                        class="inline-flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all text-lg group">
+                        Rejoignez l'aventure
+                        <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <!-- Team Cards / Visuals -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+
+                    <!-- Founder 1 -->
+                    <div class="relative group cursor-pointer">
+                        <div
+                            class="aspect-[3/4] rounded-2xl overflow-hidden shadow-soft hover:shadow-xl transition-all duration-300 bg-white relative border border-slate-100">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-blue-50 to-white flex items-center justify-center text-slate-300">
+                                <i data-lucide="user" class="w-16 h-16 opacity-50"></i>
+                            </div>
+                            <!-- Overlay -->
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-secondary/90 to-transparent/0 flex flex-col justify-end p-6 translate-y-4 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-500">
+                                <h4 class="text-white font-bold text-xl font-display">Oussama</h4>
+                                <span class="text-blue-200 text-sm font-medium">Co-Fondateur & Tech</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Founder 2 (Lifted up slightly for dynamic layout) -->
+                    <div class="relative group cursor-pointer sm:-mt-8">
+                        <div
+                            class="aspect-[3/4] rounded-2xl overflow-hidden shadow-soft hover:shadow-xl transition-all duration-300 bg-white relative border border-slate-100">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-blue-50 to-white flex items-center justify-center text-slate-300">
+                                <i data-lucide="user" class="w-16 h-16 opacity-50"></i>
+                            </div>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-secondary/90 to-transparent/0 flex flex-col justify-end p-6 translate-y-4 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-500">
+                                <h4 class="text-white font-bold text-xl font-display">Meryem</h4>
+                                <span class="text-blue-200 text-sm font-medium">Co-Fondatrice & Ops</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Founder 3 -->
+                    <div class="relative group cursor-pointer">
+                        <div
+                            class="aspect-[3/4] rounded-2xl overflow-hidden shadow-soft hover:shadow-xl transition-all duration-300 bg-white relative border border-slate-100">
+                            <div
+                                class="absolute inset-0 bg-gradient-to-br from-blue-50 to-white flex items-center justify-center text-slate-300">
+                                <i data-lucide="user" class="w-16 h-16 opacity-50"></i>
+                            </div>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-secondary/90 to-transparent/0 flex flex-col justify-end p-6 translate-y-4 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-500">
+                                <h4 class="text-white font-bold text-xl font-display">Hiba</h4>
+                                <span class="text-blue-200 text-sm font-medium">Co-Fondatrice & Brand</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Identical to index.html) -->
+    <footer class="bg-secondary text-slate-300 py-16">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-1">
+                <a href="index.html" class="inline-flex items-center gap-2 mb-6 group">
+                    <img src="logo-promaallem.png" alt="ProMaallem"
+                        class="h-8 w-auto brightness-0 invert opacity-90 group-hover:opacity-100 transition">
+                    <span class="font-display font-bold text-xl text-white tracking-tight">ProMaallem</span>
+                </a>
+                <p class="text-sm leading-relaxed text-slate-400 mb-6">La plateforme de référence pour tous vos travaux
+                    à domicile au Maroc. Qualité, confiance et rapidité.</p>
+                <div class="flex items-center gap-4">
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="#"
+                        class="text-slate-400 hover:text-white transition-colors bg-white/5 p-2 rounded-full hover:bg-white/10"><i
+                            data-lucide="linkedin" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Liens Utiles</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="about.html" class="hover:text-primary transition-colors flex items-center gap-2">Qui
+                            sommes-nous</a></li>
+                    <li><a href="services.html"
+                            class="hover:text-primary transition-colors flex items-center gap-2">Services</a></li>
+                    <li><a href="artisans.html" class="hover:text-primary transition-colors flex items-center gap-2">Nos
+                            Experts</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Légal</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#" class="hover:text-primary transition-colors">Conditions Générales</a></li>
+                    <li><a href="#" class="hover:text-primary transition-colors">Politique de confidentialité</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-display font-bold mb-6 text-lg">Contact</h4>
+                <ul class="space-y-4 text-sm">
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="mail" class="w-4 h-4 mt-1 text-primary"></i>
+                        <span class="text-slate-400">contact@promaallem.ma</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i data-lucide="phone" class="w-4 h-4 mt-1 text-primary"></i>
+                        <span class="text-slate-400">+212 5 22 00 00 00</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+            <p>&copy; 2026 ProMaallem. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- AI Assistant Script (Standard) -->
+    <script src="js/chipp-chatbot.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
